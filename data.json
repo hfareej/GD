@@ -1,0 +1,2159 @@
+{
+ "meta": {
+  "title": "Design Resource Hub",
+  "subtitle": "Diploma in Graphic Design",
+  "instructor": "S.Husnih Farij (SLTS)",
+  "version": 1,
+  "updated": "2026-12-12"
+ },
+ "groups": [
+  {
+   "id": "found",
+   "name": "Foundations",
+   "ta": "அடிப்படைகள்"
+  },
+  {
+   "id": "ps",
+   "name": "Photoshop",
+   "ta": "ராஸ்டர் எடிட்டிங்"
+  },
+  {
+   "id": "ai",
+   "name": "Illustrator",
+   "ta": "வெக்டர் டிசைன்"
+  },
+  {
+   "id": "brand",
+   "name": "Logo & Branding",
+   "ta": "லோகோ & பிராண்டிங்"
+  },
+  {
+   "id": "media",
+   "name": "Photo · Layout · Video",
+   "ta": "புகைப்படம் · லேஅவுட் · வீடியோ"
+  },
+  {
+   "id": "career",
+   "name": "Print & Career",
+   "ta": "பிரிண்ட் & தொழில்"
+  },
+  {
+   "id": "kit",
+   "name": "Designer Toolkit",
+   "ta": "டிசைனர் கருவிப்பெட்டி"
+  }
+ ],
+ "topics": [
+  {
+   "id": "fundamentals",
+   "group": "found",
+   "icon": "🎯",
+   "color": "#E8553D",
+   "title": "Design Fundamentals",
+   "ta": "நல்ல டிசைனின் அடிப்படை விதிகள்",
+   "session": "Session 1",
+   "summary": "The principles behind every good design — before any software.",
+   "points": [
+    "**CRAP** = Contrast, Repetition, Alignment, Proximity — the 4 core principles.",
+    "Add **Balance, Hierarchy, White space, Unity** — together the “8 pillars”.",
+    "**Hierarchy**: decide what people see 1st, 2nd and 3rd using size, colour and weight.",
+    "**White space** is not empty space — it lets the design breathe and look premium.",
+    "Good design sends **one clear message**; bad design shouts everything at once.",
+    "**Squint test**: blur your eyes — the most important element should still stand out."
+   ],
+   "tip": "Less but better — remove one element before you add another.",
+   "links": [
+    {
+     "t": "Beginning Graphic Design: Fundamentals",
+     "u": "https://www.youtube.com/watch?v=YqQx75OPRa0",
+     "k": "video",
+     "by": "GCFLearnFree",
+     "d": "6 min"
+    },
+    {
+     "t": "Beginning Graphic Design — full series",
+     "u": "https://www.youtube.com/playlist?list=PLpQQipWcxwt9U7qgyYkvNH3Mp8XHXCMmQ",
+     "k": "playlist",
+     "by": "GCFLearnFree"
+    },
+    {
+     "t": "Beginners Guide to Graphic Design (45 episodes)",
+     "u": "https://www.youtube.com/watch?v=WONZVnlam6U",
+     "k": "video",
+     "by": "Gareth David Studio",
+     "d": ""
+    },
+    {
+     "t": "Learn Graphic Design — playlist",
+     "u": "https://www.youtube.com/playlist?list=PLYfCBK8IplO79DPi9HN8IvXnDchG46dao",
+     "k": "playlist",
+     "by": "Gareth David Studio"
+    },
+    {
+     "t": "The Principles of Design — free course",
+     "u": "https://www.youtube.com/watch?v=9EPTM91TBDU",
+     "k": "video",
+     "by": "Envato",
+     "d": "22 min"
+    },
+    {
+     "t": "Understanding the Principles of Design",
+     "u": "https://www.youtube.com/watch?v=UmHMVU6dceA",
+     "k": "video",
+     "by": "Canva",
+     "d": "10 min"
+    },
+    {
+     "t": "C.R.A.P. design principles",
+     "u": "https://www.youtube.com/watch?v=uwNClNmekGU",
+     "k": "video",
+     "by": "Jesse Showalter",
+     "d": "9 min"
+    },
+    {
+     "t": "Amateur vs Pro: before & after examples",
+     "u": "https://www.youtube.com/watch?v=xzyvO71XEaA",
+     "k": "video",
+     "by": "Satori Graphics",
+     "d": "9 min"
+    },
+    {
+     "t": "Master minimal design",
+     "u": "https://www.youtube.com/watch?v=CuKPfODOsnA",
+     "k": "video",
+     "by": "Satori Graphics",
+     "d": "12 min"
+    },
+    {
+     "t": "Principles of Design (Tamil)",
+     "u": "https://www.youtube.com/watch?v=PBDia-owCPs",
+     "k": "tamil",
+     "by": "Adobe Tamizha",
+     "d": "15 min"
+    },
+    {
+     "t": "What is Graphic Designing? (Tamil)",
+     "u": "https://www.youtube.com/watch?v=6C1tPe2r24M",
+     "k": "tamil",
+     "by": "Allen Anderson",
+     "d": "7 min"
+    },
+    {
+     "t": "Canva Design School",
+     "u": "https://www.canva.com/designschool/",
+     "k": "guide",
+     "by": "Canva"
+    },
+    {
+     "t": "The Non-Designer's Design Book",
+     "u": "https://openlibrary.org/search?q=The+Non-Designer%27s+Design+Book+Robin+Williams",
+     "k": "book",
+     "by": "Robin Williams"
+    }
+   ]
+  },
+  {
+   "id": "colour",
+   "group": "found",
+   "icon": "🎨",
+   "color": "#D946A8",
+   "title": "Colour Theory",
+   "ta": "நிறங்களின் மொழியும் உளவியலும்",
+   "session": "Session 2",
+   "summary": "Choose colours with a reason: harmony, mood and contrast.",
+   "points": [
+    "**RGB** = screens (light). **CMYK** = print (ink). Design in the mode of the final output.",
+    "Harmonies: **complementary** (opposites), **analogous** (neighbours), **triadic**, **monochrome**.",
+    "**Hue** = the colour · **Saturation** = intensity · **Value** = light or dark.",
+    "**60-30-10 rule**: 60% main/background, 30% secondary, 10% accent.",
+    "Psychology: red = energy, blue = trust, green = nature, yellow = optimism, black = luxury — culture changes meaning.",
+    "Check text **contrast**: at least 4.5 : 1 for normal text (WCAG)."
+   ],
+   "tip": "Build your palette from one strong brand colour, then add a neutral and one accent.",
+   "links": [
+    {
+     "t": "'Colour' — visual element of design",
+     "u": "https://www.youtube.com/watch?v=byDNMLTuOqI",
+     "k": "video",
+     "by": "Gareth David Studio",
+     "d": ""
+    },
+    {
+     "t": "The only colour theory video you need",
+     "u": "https://www.youtube.com/watch?v=HKtTNOgfhAU",
+     "k": "video",
+     "by": "Satori Graphics",
+     "d": "32 min"
+    },
+    {
+     "t": "The psychology of colour in design",
+     "u": "https://www.youtube.com/watch?v=6Ten8xjkXhw",
+     "k": "video",
+     "by": "Lindsay Marsh",
+     "d": "9 min"
+    },
+    {
+     "t": "Adobe Color — colour wheel",
+     "u": "https://color.adobe.com/",
+     "k": "tool",
+     "by": "Adobe"
+    },
+    {
+     "t": "Coolors — palette generator",
+     "u": "https://coolors.co/",
+     "k": "tool",
+     "by": ""
+    },
+    {
+     "t": "Color Hunt — curated palettes",
+     "u": "https://colorhunt.co/",
+     "k": "tool",
+     "by": ""
+    },
+    {
+     "t": "WebAIM contrast checker",
+     "u": "https://webaim.org/resources/contrastchecker/",
+     "k": "tool",
+     "by": ""
+    },
+    {
+     "t": "Color game — train your eye",
+     "u": "https://color.method.ac/",
+     "k": "practice",
+     "by": "Method of Action"
+    },
+    {
+     "t": "Colour modes in Photoshop",
+     "u": "https://helpx.adobe.com/photoshop/desktop/adjust-color/choose-colors/color-modes-in-photoshop.html",
+     "k": "guide",
+     "by": "Adobe Help"
+    },
+    {
+     "t": "Interaction of Color",
+     "u": "https://openlibrary.org/search?q=Interaction+of+Color+Josef+Albers",
+     "k": "book",
+     "by": "Josef Albers"
+    }
+   ]
+  },
+  {
+   "id": "type",
+   "group": "found",
+   "icon": "🔤",
+   "color": "#7C3AED",
+   "title": "Typography",
+   "ta": "எழுத்துருக்களை சரியாகப் பயன்படுத்துவது",
+   "session": "Session 2",
+   "summary": "Fonts carry the voice of a design — choose, pair and space them well.",
+   "points": [
+    "Families: **Serif** (classic, trust) · **Sans-serif** (modern, clean) · **Script** · **Display**.",
+    "Anatomy: baseline, x-height, cap height, ascender, descender.",
+    "**Kerning** = space between 2 letters · **Tracking** = all letters · **Leading** = between lines.",
+    "Pair max **2 fonts**: one for headings, one for body — make them contrast.",
+    "Create hierarchy with **size, weight and colour**, not with 5 different fonts.",
+    "Body text reads best at **45–75 characters** per line."
+   ],
+   "tip": "Never stretch or squash type — choose a condensed or wide font instead.",
+   "links": [
+    {
+     "t": "Beginning Graphic Design: Typography",
+     "u": "https://www.youtube.com/watch?v=sByzHoiYFX0",
+     "k": "video",
+     "by": "GCFLearnFree",
+     "d": ""
+    },
+    {
+     "t": "The anatomy of typography",
+     "u": "https://www.youtube.com/watch?v=DnscuBj4eGM",
+     "k": "video",
+     "by": "Lindsay Marsh",
+     "d": "7 min"
+    },
+    {
+     "t": "Typography terms A to Z",
+     "u": "https://www.youtube.com/watch?v=WzVl_ATHUQ0",
+     "k": "video",
+     "by": "The Futur",
+     "d": "3 min"
+    },
+    {
+     "t": "Kerning, tracking & leading",
+     "u": "https://www.youtube.com/watch?v=wn4gBoAzTmA",
+     "k": "video",
+     "by": "Envato",
+     "d": "2 min"
+    },
+    {
+     "t": "Font pairing — use these instead",
+     "u": "https://www.youtube.com/watch?v=kew6UGCaPQs",
+     "k": "video",
+     "by": "Satori Graphics",
+     "d": "5 min"
+    },
+    {
+     "t": "10 tips for pairing fonts",
+     "u": "https://www.youtube.com/watch?v=q3oI4G3zJa8",
+     "k": "video",
+     "by": "tutvid",
+     "d": "11 min"
+    },
+    {
+     "t": "Google Fonts Knowledge",
+     "u": "https://fonts.google.com/knowledge",
+     "k": "guide",
+     "by": "Google Fonts"
+    },
+    {
+     "t": "Kern Type — kerning game",
+     "u": "https://type.method.ac/",
+     "k": "practice",
+     "by": "Method of Action"
+    },
+    {
+     "t": "Fontpair — font combinations",
+     "u": "https://fontpair.co/",
+     "k": "tool",
+     "by": ""
+    },
+    {
+     "t": "WhatTheFont — identify a font",
+     "u": "https://www.myfonts.com/pages/whatthefont",
+     "k": "tool",
+     "by": "MyFonts"
+    },
+    {
+     "t": "Thinking with Type (companion site)",
+     "u": "http://thinkingwithtype.com/",
+     "k": "book",
+     "by": "Ellen Lupton"
+    },
+    {
+     "t": "Practical Typography (free web book)",
+     "u": "https://practicaltypography.com/",
+     "k": "book",
+     "by": "Matthew Butterick"
+    }
+   ]
+  },
+  {
+   "id": "canva",
+   "group": "found",
+   "icon": "✨",
+   "color": "#00A3C4",
+   "title": "Canva",
+   "ta": "வேகமான டிசைன்களுக்கு Canva",
+   "session": "Session 1",
+   "summary": "Fast, template-based design for social media, print and presentations.",
+   "points": [
+    "Start with the **right size**: Post 1080×1080, Story 1080×1920, A4 for print.",
+    "Set up a **Brand Kit** once — logo, colours, fonts — and reuse it everywhere.",
+    "Templates are a **starting point**: change layout, colours and photos to make it yours.",
+    "Use alignment guides, grids and **Group** (Ctrl+G) to keep things tidy.",
+    "Download **PNG** for social media, **PDF Print** (crop marks & bleed) for printing.",
+    "Canva = speed. Photoshop / Illustrator = full control. A designer knows both."
+   ],
+   "tip": "Make one template per brand (post, story, cover) and reuse it — consistency builds brands.",
+   "links": [
+    {
+     "t": "Canva Design School (courses)",
+     "u": "https://www.canva.com/designschool/",
+     "k": "guide",
+     "by": "Canva"
+    },
+    {
+     "t": "Design School — Design Basics",
+     "u": "https://www.youtube.com/playlist?list=PLATYfhN6gQz_DV_fLJoK3f3psMwiUFxSd",
+     "k": "playlist",
+     "by": "Canva"
+    },
+    {
+     "t": "Canva official playlists",
+     "u": "https://www.youtube.com/@canva/playlists",
+     "k": "playlist",
+     "by": "Canva"
+    },
+    {
+     "t": "Canva free 2-hour masterclass",
+     "u": "https://www.youtube.com/watch?v=Llnmf5BXLBA",
+     "k": "video",
+     "by": "Bring Your Own Laptop",
+     "d": "2 h"
+    },
+    {
+     "t": "Master Canva in 15 minutes",
+     "u": "https://www.youtube.com/watch?v=jzWxBuvwuwQ",
+     "k": "video",
+     "by": "Aurelius Tjin",
+     "d": "16 min"
+    },
+    {
+     "t": "Create a Brand Kit in Canva",
+     "u": "https://www.youtube.com/watch?v=W9iG20uB7IY",
+     "k": "video",
+     "by": "Roger Coles",
+     "d": "12 min"
+    },
+    {
+     "t": "Coffee ad poster in Canva",
+     "u": "https://www.youtube.com/watch?v=AMBhxwZQFjk",
+     "k": "video",
+     "by": "GraFeeXa",
+     "d": "9 min"
+    },
+    {
+     "t": "Export a print-ready PDF from Canva",
+     "u": "https://www.youtube.com/watch?v=5JY9ajMrPrw",
+     "k": "video",
+     "by": "Crusoe Design Co.",
+     "d": "4 min"
+    },
+    {
+     "t": "Meet Magic Studio (Canva AI)",
+     "u": "https://www.youtube.com/watch?v=bVCRcNlY1yw",
+     "k": "video",
+     "by": "Canva",
+     "d": "2 min"
+    },
+    {
+     "t": "Canva full course in Tamil",
+     "u": "https://www.youtube.com/watch?v=-q5LoLMFMIc",
+     "k": "tamil",
+     "by": "Elite Ashwin",
+     "d": "1 h 12"
+    }
+   ]
+  },
+  {
+   "id": "ps-basics",
+   "group": "ps",
+   "icon": "🖼️",
+   "color": "#1F7AE0",
+   "title": "Photoshop Basics & Selections",
+   "ta": "லேயர்கள், செலக்ஷன், பென் டூல்",
+   "session": "Session 2–3",
+   "summary": "Layers, selections and the Pen tool — the core of every Photoshop job.",
+   "points": [
+    "Photoshop works with **pixels** (raster). Work **non-destructively**: layers, masks, adjustment layers.",
+    "Save **PSD** to keep layers; export **JPG/PNG** to share.",
+    "Selections: **Object / Quick Selection** = fast · **Pen tool** = clean product edges · **Select & Mask** = hair.",
+    "**Free Transform** = Ctrl+T. Name and group your layers.",
+    "Shortcuts: V move · B brush · Ctrl+J duplicate · [ ] brush size · Ctrl+Z undo."
+   ],
+   "tip": "Duplicate the background (Ctrl+J) before editing — keep the original safe.",
+   "links": [
+    {
+     "t": "Photoshop for complete beginners — Lesson 1",
+     "u": "https://www.youtube.com/watch?v=xTzvQkOll2U",
+     "k": "video",
+     "by": "PiXimperfect",
+     "d": "46 min"
+    },
+    {
+     "t": "Basics of Photoshop — fundamentals",
+     "u": "https://www.youtube.com/playlist?list=PLLlSBGLVsEPJbnaQBoiFubS1FcEGcUZ0-",
+     "k": "playlist",
+     "by": "PiXimperfect"
+    },
+    {
+     "t": "Master layers — Lesson 2",
+     "u": "https://www.youtube.com/watch?v=unCS9syPJjg",
+     "k": "video",
+     "by": "PiXimperfect",
+     "d": "49 min"
+    },
+    {
+     "t": "Master the Pen tool in 30 minutes",
+     "u": "https://www.youtube.com/watch?v=5kAQUNFZJXY",
+     "k": "video",
+     "by": "PiXimperfect",
+     "d": "32 min"
+    },
+    {
+     "t": "Master hair selection",
+     "u": "https://www.youtube.com/watch?v=ek6ip2_GdYQ",
+     "k": "video",
+     "by": "PiXimperfect",
+     "d": "28 min"
+    },
+    {
+     "t": "Select and Mask workspace",
+     "u": "https://www.youtube.com/watch?v=vUqP4WJ-vTc",
+     "k": "video",
+     "by": "PHLEARN",
+     "d": "18 min"
+    },
+    {
+     "t": "Customise your workspace",
+     "u": "https://www.youtube.com/watch?v=I8oTFIOwgBE",
+     "k": "video",
+     "by": "PHLEARN",
+     "d": "17 min"
+    },
+    {
+     "t": "Essential Photoshop shortcuts",
+     "u": "https://www.youtube.com/watch?v=ZnhL2gRJHGI",
+     "k": "video",
+     "by": "Fstoppers",
+     "d": "14 min"
+    },
+    {
+     "t": "Photoshop user guide",
+     "u": "https://helpx.adobe.com/photoshop/desktop.html",
+     "k": "guide",
+     "by": "Adobe Help"
+    },
+    {
+     "t": "Selection tools overview",
+     "u": "https://helpx.adobe.com/photoshop/desktop/make-selections/get-started-selections/selection-tools-overview.html",
+     "k": "guide",
+     "by": "Adobe Help"
+    },
+    {
+     "t": "Photoshop keyboard shortcuts",
+     "u": "https://helpx.adobe.com/photoshop/desktop/get-started/settings-and-preferences/view-keyboard-shortcuts.html",
+     "k": "guide",
+     "by": "Adobe Help"
+    },
+    {
+     "t": "The Bezier Game — pen practice",
+     "u": "https://bezier.method.ac/",
+     "k": "practice",
+     "by": "Method of Action"
+    },
+    {
+     "t": "Photoshop 1-hour beginner guide (Tamil)",
+     "u": "https://www.youtube.com/watch?v=BEUxMOZiBPY",
+     "k": "tamil",
+     "by": "Valavan Talks",
+     "d": "1 h"
+    },
+    {
+     "t": "Photoshop beginner classes (Tamil)",
+     "u": "https://www.youtube.com/playlist?list=PLOsXS5vCdWgr5jRlUhYrisVq7R6ld_-RG",
+     "k": "tamil",
+     "by": "Adobe Tamizha",
+     "d": "Playlist"
+    },
+    {
+     "t": "Photoshop full course (Tamil)",
+     "u": "https://www.youtube.com/watch?v=FCLLZF-v4Hc",
+     "k": "tamil",
+     "by": "BTree Systems",
+     "d": "4 h 34"
+    }
+   ]
+  },
+  {
+   "id": "ps-retouch",
+   "group": "ps",
+   "icon": "🩹",
+   "color": "#0EA5A4",
+   "title": "Photoshop Retouching",
+   "ta": "புகைப்படங்களை சுத்தம் செய்து அழகுபடுத்துதல்",
+   "session": "Session 4",
+   "summary": "Clean up spots, remove objects and retouch skin naturally.",
+   "points": [
+    "**Spot Healing** = quick blemishes · **Healing Brush** = Alt-click a source · **Patch** = bigger areas · **Clone Stamp** = exact copy.",
+    "**Content-Aware Fill** removes objects using the surrounding pixels.",
+    "**Generative Fill** (AI): select an area, type a prompt, then check the result carefully.",
+    "Retouch on a **new empty layer** with “Sample: Current & Below”.",
+    "Skin: **keep the texture**. Frequency separation splits colour from texture."
+   ],
+   "tip": "Natural beats perfect — if people can tell it was retouched, it is too much.",
+   "links": [
+    {
+     "t": "Skin retouching tips & tricks",
+     "u": "https://www.youtube.com/playlist?list=PLLlSBGLVsEPILJdt-HZRnAxpi5VdbHByz",
+     "k": "playlist",
+     "by": "PiXimperfect"
+    },
+    {
+     "t": "High-end skin softening in 1 minute",
+     "u": "https://www.youtube.com/watch?v=89AowdLeZUA",
+     "k": "video",
+     "by": "PiXimperfect",
+     "d": "8 min"
+    },
+    {
+     "t": "Generative Fill — 20 epic uses",
+     "u": "https://www.youtube.com/watch?v=NvUZIm083P8",
+     "k": "video",
+     "by": "PiXimperfect",
+     "d": "16 min"
+    },
+    {
+     "t": "Frequency separation retouching",
+     "u": "https://www.youtube.com/watch?v=ldhG9fmgC7o",
+     "k": "video",
+     "by": "PHLEARN",
+     "d": "14 min"
+    },
+    {
+     "t": "Modern frequency separation (easier)",
+     "u": "https://www.youtube.com/watch?v=bMkoCQA0o4o",
+     "k": "video",
+     "by": "PiXimperfect",
+     "d": "13 min"
+    },
+    {
+     "t": "Spot Healing Brush & Patch tool",
+     "u": "https://www.youtube.com/watch?v=sAvn1vo4xDY",
+     "k": "video",
+     "by": "Adobe Photoshop",
+     "d": "5 min"
+    },
+    {
+     "t": "Retouch with Clone Stamp",
+     "u": "https://helpx.adobe.com/photoshop/desktop/repair-retouch/heal-clone/retouch-images-with-the-clone-stamp-tool.html",
+     "k": "guide",
+     "by": "Adobe Help"
+    },
+    {
+     "t": "Remove objects with Content-Aware Fill",
+     "u": "https://helpx.adobe.com/photoshop/desktop/repair-retouch/remove-objects-fill-space/remove-objects-with-content-aware-fill.html",
+     "k": "guide",
+     "by": "Adobe Help"
+    },
+    {
+     "t": "Use Generative Fill",
+     "u": "https://helpx.adobe.com/photoshop/desktop/create-open-import-images/create-images/edit-images-with-generative-fill.html",
+     "k": "guide",
+     "by": "Adobe Help"
+    }
+   ]
+  },
+  {
+   "id": "ps-composite",
+   "group": "ps",
+   "icon": "🌌",
+   "color": "#4F46E5",
+   "title": "Photoshop Compositing",
+   "ta": "பல படங்களை இணைத்து ஒரு காட்சி உருவாக்குதல்",
+   "session": "Session 5",
+   "summary": "Masks, blend modes and colour matching for posters and photo manipulation.",
+   "points": [
+    "**Layer mask**: white reveals, black hides — never use the eraser.",
+    "**Blend modes**: Multiply darkens (drops white) · Screen lightens (drops black) · Overlay / Soft Light add contrast.",
+    "Match **light direction, colour and perspective** across every image.",
+    "**Clipping mask** (Alt-click between layers) applies an adjustment to one layer only.",
+    "Finish with a **global colour grade** (Curves / Color Lookup) to unify the scene."
+   ],
+   "tip": "Add a shadow under every placed object — it is what makes it sit in the scene.",
+   "links": [
+    {
+     "t": "Layer mask — Lesson 4",
+     "u": "https://www.youtube.com/watch?v=aNpO6G72O3w",
+     "k": "video",
+     "by": "PiXimperfect",
+     "d": "29 min"
+    },
+    {
+     "t": "Blending modes — Lesson 5",
+     "u": "https://www.youtube.com/watch?v=doI1eH_nCxs",
+     "k": "video",
+     "by": "PiXimperfect",
+     "d": "27 min"
+    },
+    {
+     "t": "The science of all 27 blend modes",
+     "u": "https://www.youtube.com/watch?v=i1D9ijh3_-I",
+     "k": "video",
+     "by": "PiXimperfect",
+     "d": "42 min"
+    },
+    {
+     "t": "Compositing 101 — techniques",
+     "u": "https://www.youtube.com/playlist?list=PLLlSBGLVsEPKb5JxfOJKKVTxFELozl8Og",
+     "k": "playlist",
+     "by": "PiXimperfect"
+    },
+    {
+     "t": "Fundamentals of compositing",
+     "u": "https://www.youtube.com/watch?v=p1nkKOWKzYc",
+     "k": "video",
+     "by": "Adobe Photoshop",
+     "d": "9 min"
+    },
+    {
+     "t": "13 photo manipulation tips",
+     "u": "https://www.youtube.com/watch?v=uSUpLsZTrdM",
+     "k": "video",
+     "by": "Dansky",
+     "d": "11 min"
+    },
+    {
+     "t": "Hollywood-level fantasy movie poster",
+     "u": "https://www.youtube.com/watch?v=0wxLZbnHgAY",
+     "k": "video",
+     "by": "Benny Productions",
+     "d": "11 min"
+    },
+    {
+     "t": "Benny Productions — poster tutorials",
+     "u": "https://www.youtube.com/@BennyProductions/videos",
+     "k": "playlist",
+     "by": "Benny Productions"
+    },
+    {
+     "t": "Blending mode descriptions",
+     "u": "https://helpx.adobe.com/photoshop/desktop/repair-retouch/adjust-light-tone/blending-mode-descriptions.html",
+     "k": "guide",
+     "by": "Adobe Help"
+    },
+    {
+     "t": "Creative poster designs (Tamil)",
+     "u": "https://www.youtube.com/playlist?list=PLOsXS5vCdWgqRE3wzlgWHCcDqt96lw2y9",
+     "k": "tamil",
+     "by": "Adobe Tamizha",
+     "d": "Playlist"
+    },
+    {
+     "t": "Adobe Photoshop Classroom in a Book",
+     "u": "https://openlibrary.org/search?q=Adobe+Photoshop+Classroom+in+a+Book+Adobe+Press",
+     "k": "book",
+     "by": "Adobe Press"
+    }
+   ]
+  },
+  {
+   "id": "ai-basics",
+   "group": "ai",
+   "icon": "✒️",
+   "color": "#F28C00",
+   "title": "Illustrator Basics",
+   "ta": "வெக்டர் — எவ்வளவு பெரிதாக்கினாலும் தெளிவு",
+   "session": "Session 6",
+   "summary": "Vector paths, the Pen tool and artboards — scalable artwork for logos and print.",
+   "points": [
+    "**Vector** = maths paths, sharp at any size. **Raster** = pixels, blurs when enlarged.",
+    "Use vector for **logos, icons, illustrations and print**; raster for photos.",
+    "**Pen tool**: click = corner, click-drag = curve, Alt = break the handle.",
+    "The **Curvature tool** is the easy way to draw smooth curves.",
+    "**Artboards** = pages. Use CMYK documents for print.",
+    "Shortcuts: V select · A direct select · P pen · Ctrl+G group · Ctrl+Shift+O outline text."
+   ],
+   "tip": "Fewer anchor points = smoother curves. Place points at the extremes of a curve.",
+   "links": [
+    {
+     "t": "Complete beginners guide to Illustrator — free course",
+     "u": "https://www.youtube.com/watch?v=IBouhf4seWQ",
+     "k": "video",
+     "by": "Gareth David Studio",
+     "d": ""
+    },
+    {
+     "t": "Illustrator for beginners in 10 minutes",
+     "u": "https://www.youtube.com/watch?v=3NBKRywEbNs",
+     "k": "video",
+     "by": "Andy Tells Things",
+     "d": "10 min"
+    },
+    {
+     "t": "How to use the Pen tool",
+     "u": "https://www.youtube.com/watch?v=Rk-JGsriJ4o",
+     "k": "video",
+     "by": "Andy Tells Things",
+     "d": "15 min"
+    },
+    {
+     "t": "Vector vs raster graphics",
+     "u": "https://www.youtube.com/watch?v=p2thSkOa_Xg",
+     "k": "video",
+     "by": "Buddy Media",
+     "d": "3 min"
+    },
+    {
+     "t": "Draw a vector logo with shapes",
+     "u": "https://www.youtube.com/watch?v=xE8-LyEJQd8",
+     "k": "video",
+     "by": "Dansky",
+     "d": ""
+    },
+    {
+     "t": "Golden ratio in graphic design",
+     "u": "https://www.youtube.com/watch?v=MxiqsEm159U",
+     "k": "video",
+     "by": "Will Paterson",
+     "d": "11 min"
+    },
+    {
+     "t": "Illustrator shortcuts like a pro",
+     "u": "https://www.youtube.com/watch?v=2YIW0HzM-PA",
+     "k": "video",
+     "by": "Andy Tells Things",
+     "d": "12 min"
+    },
+    {
+     "t": "Illustrator user guide",
+     "u": "https://helpx.adobe.com/illustrator/desktop.html",
+     "k": "guide",
+     "by": "Adobe Help"
+    },
+    {
+     "t": "Draw with the Pen tool",
+     "u": "https://helpx.adobe.com/illustrator/desktop/draw-shapes-and-paths/draw-shapes/draw-line-segments-with-the-pen-tool.html",
+     "k": "guide",
+     "by": "Adobe Help"
+    },
+    {
+     "t": "Illustrator keyboard shortcuts",
+     "u": "https://helpx.adobe.com/illustrator/desktop/get-started/preferences-and-settings/default-keyboard-shortcuts-for-illustrator.html",
+     "k": "guide",
+     "by": "Adobe Help"
+    },
+    {
+     "t": "The Bezier Game",
+     "u": "https://bezier.method.ac/",
+     "k": "practice",
+     "by": "Method of Action"
+    },
+    {
+     "t": "Shape Type — letterform game",
+     "u": "https://shape.method.ac/",
+     "k": "practice",
+     "by": "Method of Action"
+    },
+    {
+     "t": "Introduction to Illustrator — Class 1 (Tamil)",
+     "u": "https://www.youtube.com/watch?v=eP8tnHAjynA",
+     "k": "tamil",
+     "by": "Next Generation Tamil",
+     "d": "10 min"
+    },
+    {
+     "t": "Illustrator tutorials (Tamil)",
+     "u": "https://www.youtube.com/playlist?list=PLOsXS5vCdWgpp9AFioS_4bCv5sPyUej63",
+     "k": "tamil",
+     "by": "Adobe Tamizha",
+     "d": "Playlist"
+    },
+    {
+     "t": "Illustrator full course (Tamil)",
+     "u": "https://www.youtube.com/watch?v=vp85vmEE99s",
+     "k": "tamil",
+     "by": "BTree Systems",
+     "d": "6 h 37"
+    }
+   ]
+  },
+  {
+   "id": "ai-shapes",
+   "group": "ai",
+   "icon": "🧩",
+   "color": "#EAB308",
+   "title": "Pathfinder, Shapes & Type",
+   "ta": "வடிவங்களை இணைத்து லோகோ உருவாக்குதல்",
+   "session": "Session 7",
+   "summary": "Combine simple shapes into logos; align perfectly; set type on a path.",
+   "points": [
+    "**Pathfinder**: Unite, Minus Front, Intersect, Exclude, Divide.",
+    "**Shape Builder** (Shift+M): drag to merge, Alt-drag to delete — fastest for logos.",
+    "**Align panel**: align to selection, key object or artboard; distribute spacing evenly.",
+    "**Type on a Path**: draw a circle and use the Type on a Path tool — great for badges.",
+    "**Create Outlines** (Ctrl+Shift+O) before sending a logo so fonts never change."
+   ],
+   "tip": "Build logos from circles and grids — it gives them balance people feel but cannot explain.",
+   "links": [
+    {
+     "t": "10 famous logos made only with circles",
+     "u": "https://www.youtube.com/watch?v=afKvcG1ezh4",
+     "k": "video",
+     "by": "Yes I'm a Designer",
+     "d": "21 min"
+    },
+    {
+     "t": "Pathfinder vs Shape Builder",
+     "u": "https://www.youtube.com/watch?v=cyIfmvjr9DU",
+     "k": "video",
+     "by": "Dansky",
+     "d": "7 min"
+    },
+    {
+     "t": "Retro badge logo in Illustrator",
+     "u": "https://www.youtube.com/watch?v=jrYv31kh-7o",
+     "k": "video",
+     "by": "Spoon Graphics",
+     "d": "8 min"
+    },
+    {
+     "t": "Align & distribute objects",
+     "u": "https://www.youtube.com/watch?v=qRWV-ZbCFbs",
+     "k": "video",
+     "by": "Pixel & Bracket",
+     "d": "9 min"
+    },
+    {
+     "t": "Envelope distort on text — correctly",
+     "u": "https://www.youtube.com/watch?v=tyRbO7cYeIU",
+     "k": "video",
+     "by": "PANTER",
+     "d": "5 min"
+    },
+    {
+     "t": "Create type on a path",
+     "u": "https://helpx.adobe.com/illustrator/desktop/design-with-text/edit-format-text/create-type-on-a-path.html",
+     "k": "guide",
+     "by": "Adobe Help"
+    },
+    {
+     "t": "Alignment panel — beginner class 5 (Tamil)",
+     "u": "https://www.youtube.com/watch?v=f0jARJtzPIc",
+     "k": "tamil",
+     "by": "Adobe Tamizha",
+     "d": "11 min"
+    },
+    {
+     "t": "Grid Systems in Graphic Design",
+     "u": "https://openlibrary.org/search?q=Grid+Systems+in+Graphic+Design+Josef+M%C3%BCller-Brockmann",
+     "k": "book",
+     "by": "Josef Müller-Brockmann"
+    }
+   ]
+  },
+  {
+   "id": "ai-effects",
+   "group": "ai",
+   "icon": "🌈",
+   "color": "#EC4899",
+   "title": "Illustrator Effects, 3D & Patterns",
+   "ta": "கிரேடியன்ட், 3D, பேட்டர்ன்",
+   "session": "Session 8",
+   "summary": "Gradients, mesh, 3D and seamless patterns for packaging and illustration.",
+   "points": [
+    "**Gradients**: linear, radial and freeform — save them as swatches.",
+    "**Gradient Mesh** paints smooth shading for realistic vector art.",
+    "**3D & Materials**: Extrude, Revolve, Inflate — then adjust the lighting.",
+    "**Pattern**: Object › Pattern › Make → a seamless repeat swatch (great for packaging).",
+    "**Envelope Distort / Warp** bends text and shapes.",
+    "**Image Trace** turns sketches into vectors — always clean up afterwards."
+   ],
+   "tip": "Make your brand pattern from pieces of the logo — instant consistency.",
+   "links": [
+    {
+     "t": "Freeform gradients",
+     "u": "https://www.youtube.com/watch?v=mvKOgSPkjn8",
+     "k": "video",
+     "by": "Dansky",
+     "d": "4 min"
+    },
+    {
+     "t": "Gradient Mesh tool",
+     "u": "https://www.youtube.com/watch?v=jNH7g0jAaKw",
+     "k": "video",
+     "by": "Erin Gipford",
+     "d": "11 min"
+    },
+    {
+     "t": "Inflate anything with 3D",
+     "u": "https://www.youtube.com/watch?v=zU704zQoO3o",
+     "k": "video",
+     "by": "Caleb Tsai",
+     "d": "3 min"
+    },
+    {
+     "t": "3D logo design — tips & things to avoid",
+     "u": "https://www.youtube.com/watch?v=1dLyXIyr_Nw",
+     "k": "video",
+     "by": "Dansky",
+     "d": "5 min"
+    },
+    {
+     "t": "Create a seamless pattern",
+     "u": "https://www.youtube.com/watch?v=23WYupvKZo0",
+     "k": "video",
+     "by": "Spoon Graphics",
+     "d": "5 min"
+    },
+    {
+     "t": "Geometric triangle pattern",
+     "u": "https://www.youtube.com/watch?v=rc29jjHYgAI",
+     "k": "video",
+     "by": "Spoon Graphics",
+     "d": "6 min"
+    },
+    {
+     "t": "Create 3D objects",
+     "u": "https://helpx.adobe.com/illustrator/desktop/special-effects-styles/create-3d-graphics/create-3d-objects.html",
+     "k": "guide",
+     "by": "Adobe Help"
+    },
+    {
+     "t": "Image Trace options",
+     "u": "https://helpx.adobe.com/illustrator/desktop/manage-objects/traces-mockups-symbols/image-trace-panel-options.html",
+     "k": "guide",
+     "by": "Adobe Help"
+    },
+    {
+     "t": "Adobe Illustrator Classroom in a Book",
+     "u": "https://openlibrary.org/search?q=Adobe+Illustrator+Classroom+in+a+Book+Adobe+Press",
+     "k": "book",
+     "by": "Adobe Press"
+    }
+   ]
+  },
+  {
+   "id": "logo",
+   "group": "brand",
+   "icon": "💡",
+   "color": "#F59E0B",
+   "title": "Logo Design Process",
+   "ta": "யோசனையில் இருந்து லோகோ வரை",
+   "session": "Session 9",
+   "summary": "From client brief to final logo — research, sketch, digitise, present.",
+   "points": [
+    "Process: **Brief → Research → Keywords & mind map → Mood board → Sketch → Digitise → Refine → Present**.",
+    "7 types: wordmark, lettermark, pictorial, abstract, mascot, combination, emblem.",
+    "A good logo is **simple, memorable, timeless, versatile, appropriate**.",
+    "Test it in **black & white** and at **tiny sizes** (16 px) first.",
+    "Sketch **20+ ideas** on paper before touching the computer."
+   ],
+   "tip": "Your first idea is rarely your best — keep sketching after you “like” one.",
+   "links": [
+    {
+     "t": "From sketch to logo — full real process",
+     "u": "https://www.youtube.com/watch?v=zipw9sx9Hy4",
+     "k": "video",
+     "by": "Will Paterson",
+     "d": ""
+    },
+    {
+     "t": "How to sketch logo ideas professionally",
+     "u": "https://www.youtube.com/watch?v=ikrVDEhblg8",
+     "k": "video",
+     "by": "Will Paterson",
+     "d": ""
+    },
+    {
+     "t": "How to mood board for logo design",
+     "u": "https://www.youtube.com/watch?v=KfV5iR2Bd4Q",
+     "k": "video",
+     "by": "Will Paterson",
+     "d": "11 min"
+    },
+    {
+     "t": "The 7 types of logos",
+     "u": "https://www.youtube.com/watch?v=mKNAWeKIMfo",
+     "k": "video",
+     "by": "99designs",
+     "d": "4 min"
+    },
+    {
+     "t": "The full guide to logo design rules",
+     "u": "https://www.youtube.com/watch?v=g2bSztQ_Q7g",
+     "k": "video",
+     "by": "Satori Graphics",
+     "d": "20 min"
+    },
+    {
+     "t": "The logo design process explained",
+     "u": "https://www.youtube.com/playlist?list=PL-c9Rq56P4KmHHbZDGBeXoxecmilDNAYW",
+     "k": "playlist",
+     "by": "Satori Graphics"
+    },
+    {
+     "t": "What is branding? 3-minute crash course",
+     "u": "https://www.youtube.com/watch?v=_cj6TJfLYVI",
+     "k": "video",
+     "by": "The Futur",
+     "d": "3 min"
+    },
+    {
+     "t": "Brand strategy for designers",
+     "u": "https://www.youtube.com/watch?v=tgDjT6G5VZo",
+     "k": "video",
+     "by": "The Futur",
+     "d": "31 min"
+    },
+    {
+     "t": "Logo design in Illustrator (Tamil)",
+     "u": "https://www.youtube.com/watch?v=nD2ZcFr1P0Q",
+     "k": "tamil",
+     "by": "Adobe Tamizha",
+     "d": "8 min"
+    },
+    {
+     "t": "Logo Design Love",
+     "u": "https://openlibrary.org/search?q=Logo+Design+Love+David+Airey",
+     "k": "book",
+     "by": "David Airey"
+    },
+    {
+     "t": "Logo Modernism",
+     "u": "https://openlibrary.org/search?q=Logo+Modernism+Jens+M%C3%BCller",
+     "k": "book",
+     "by": "Jens Müller"
+    }
+   ]
+  },
+  {
+   "id": "brand",
+   "group": "brand",
+   "icon": "🏷️",
+   "color": "#B45309",
+   "title": "Brand Identity & Mockups",
+   "ta": "முழு பிராண்ட் அடையாளம் — லோகோவுக்கு அப்பால்",
+   "session": "Session 10",
+   "summary": "Turn a logo into a complete, consistent brand system.",
+   "points": [
+    "Brand identity = **logo + colours + typography + patterns + imagery + voice**.",
+    "A **brand guide** (one-sheet or book) keeps every design consistent.",
+    "Stationery: business card **90×55 mm**, letterhead A4 — add **3 mm bleed**.",
+    "**Mockups** (PSD smart objects) show clients the design in real life.",
+    "Present a story: **problem → idea → logo → system → mockups**."
+   ],
+   "tip": "A brand is consistency — same colours, fonts and tone on every single touchpoint.",
+   "links": [
+    {
+     "t": "How to design a brand identity — full process",
+     "u": "https://www.youtube.com/watch?v=N6fRAAX9ums",
+     "k": "video",
+     "by": "Abi Connick",
+     "d": "10 min"
+    },
+    {
+     "t": "How to present your logos to clients",
+     "u": "https://www.youtube.com/watch?v=Mp-RRrjlDHs",
+     "k": "video",
+     "by": "Abi Connick",
+     "d": "6 min"
+    },
+    {
+     "t": "Brand guideline fundamentals",
+     "u": "https://www.youtube.com/watch?v=DJg4Pl_61B4",
+     "k": "video",
+     "by": "Jack Watson",
+     "d": "12 min"
+    },
+    {
+     "t": "Build brand guidelines in Illustrator",
+     "u": "https://www.youtube.com/watch?v=_BvVZSA4DJc",
+     "k": "video",
+     "by": "Jack Watson",
+     "d": "20 min"
+    },
+    {
+     "t": "Photoshop mockups in 3 minutes",
+     "u": "https://www.youtube.com/watch?v=Ir8J6hbYUrM",
+     "k": "video",
+     "by": "Dansky",
+     "d": "3 min"
+    },
+    {
+     "t": "Business card setup: bleed, trim & safe zone",
+     "u": "https://www.youtube.com/watch?v=NNUQN6r17i0",
+     "k": "video",
+     "by": "Quick Fix Up",
+     "d": "4 min"
+    },
+    {
+     "t": "Letterhead design tips",
+     "u": "https://www.youtube.com/watch?v=zi5OzEUXMEU",
+     "k": "video",
+     "by": "Satori Graphics",
+     "d": "8 min"
+    },
+    {
+     "t": "Mockup World — free mockups",
+     "u": "https://www.mockupworld.co/",
+     "k": "tool",
+     "by": ""
+    },
+    {
+     "t": "Unblast — free mockups",
+     "u": "https://unblast.com/",
+     "k": "tool",
+     "by": ""
+    },
+    {
+     "t": "Designing Brand Identity",
+     "u": "https://openlibrary.org/search?q=Designing+Brand+Identity+Alina+Wheeler",
+     "k": "book",
+     "by": "Alina Wheeler"
+    }
+   ]
+  },
+  {
+   "id": "photo",
+   "group": "media",
+   "icon": "📷",
+   "color": "#0F766E",
+   "title": "Photography & Composition Rules",
+   "ta": "கேமரா அடிப்படை மற்றும் கம்போசிஷன் விதிகள்",
+   "session": "Session 11",
+   "summary": "Exposure, composition and light — shoot your own design assets.",
+   "points": [
+    "**Aperture**: f/1.8 = blurry background, f/11 = everything sharp.",
+    "**Shutter speed**: 1/1000 freezes action, 1/30 shows motion blur.",
+    "**ISO**: higher = brighter but grainier — keep it low when you can.",
+    "**Rule of thirds**: put the subject on the grid lines (turn on the phone grid).",
+    "Also use **leading lines, framing, symmetry, negative space** and new angles.",
+    "**Soft window light** + clean background = great product and portrait photos."
+   ],
+   "tip": "Move your feet before you zoom — the best angle is rarely eye level.",
+   "links": [
+    {
+     "t": "Camera basics",
+     "u": "https://www.youtube.com/watch?v=ixRKeQMa7Nc",
+     "k": "video",
+     "by": "Peter McKinnon",
+     "d": ""
+    },
+    {
+     "t": "ISO, shutter speed & aperture explained",
+     "u": "https://www.youtube.com/watch?v=Edvpu_939l4",
+     "k": "video",
+     "by": "B&H Photo",
+     "d": "4 min"
+    },
+    {
+     "t": "Understand exposure in 12 minutes",
+     "u": "https://www.youtube.com/watch?v=r33iwr0nrjU",
+     "k": "video",
+     "by": "Never fStop",
+     "d": "13 min"
+    },
+    {
+     "t": "9 photo composition tips (Steve McCurry)",
+     "u": "https://www.youtube.com/watch?v=7ZVyNjKSr0M",
+     "k": "video",
+     "by": "COOPH",
+     "d": "3 min"
+    },
+    {
+     "t": "42 composition techniques in 8 minutes",
+     "u": "https://www.youtube.com/watch?v=HBWYieo5RmU",
+     "k": "video",
+     "by": "Liam S. Photography",
+     "d": "9 min"
+    },
+    {
+     "t": "7 easy portrait lighting setups",
+     "u": "https://www.youtube.com/watch?v=_DvYegArI-c",
+     "k": "video",
+     "by": "Mango Street",
+     "d": "2 min"
+    },
+    {
+     "t": "13 smartphone photography tips",
+     "u": "https://www.youtube.com/watch?v=_ZYGsx1i5L8",
+     "k": "video",
+     "by": "Jamie Windsor",
+     "d": "18 min"
+    },
+    {
+     "t": "Product photography at home with a phone",
+     "u": "https://www.youtube.com/watch?v=ZFqvFP4GsvI",
+     "k": "video",
+     "by": "Learn With Shopify",
+     "d": "10 min"
+    },
+    {
+     "t": "Canon exposure simulator",
+     "u": "https://www.canonoutsideofauto.ca/play/",
+     "k": "practice",
+     "by": "Canon"
+    },
+    {
+     "t": "Photography basics in 19 minutes (Tamil)",
+     "u": "https://www.youtube.com/watch?v=RMV0sVz_2GQ",
+     "k": "tamil",
+     "by": "Learn Photography in Tamil",
+     "d": "18 min"
+    },
+    {
+     "t": "Rule of thirds (Tamil)",
+     "u": "https://www.youtube.com/watch?v=2WgfMVTQ3bw",
+     "k": "tamil",
+     "by": "V2K Photography",
+     "d": "7 min"
+    },
+    {
+     "t": "Photography for beginners (Tamil)",
+     "u": "https://www.youtube.com/playlist?list=PLUNwtQPvXhvUlfNKR17Cj6kg1IKU4dUne",
+     "k": "tamil",
+     "by": "V2K Photography",
+     "d": "Playlist"
+    },
+    {
+     "t": "Shoot in manual mode (Tamil)",
+     "u": "https://www.youtube.com/watch?v=9gek_fnHQhg",
+     "k": "tamil",
+     "by": "Andrew Issac",
+     "d": "12 min"
+    },
+    {
+     "t": "Understanding Exposure",
+     "u": "https://openlibrary.org/search?q=Understanding+Exposure+Bryan+Peterson",
+     "k": "book",
+     "by": "Bryan Peterson"
+    }
+   ]
+  },
+  {
+   "id": "indesign",
+   "group": "media",
+   "icon": "📰",
+   "color": "#BE123C",
+   "title": "InDesign & Multi-page Layout",
+   "ta": "புத்தகம், பிரசுரம், மேகசின் லேஅவுட்",
+   "session": "Session 12",
+   "summary": "Brochures, magazines and books with parent pages, styles and grids.",
+   "points": [
+    "InDesign is for **multi-page** documents: brochures, magazines, books, reports.",
+    "**Parent (master) pages** hold repeating items: page numbers, headers, grids.",
+    "**Paragraph & Character Styles**: change one style and the whole document updates.",
+    "Set a **grid** (margins, columns, gutters) and align everything to it.",
+    "Place images (Ctrl+D) — they stay **linked**, not pasted.",
+    "Run **Preflight**, then export a print PDF with bleed and crop marks."
+   ],
+   "tip": "Never format text by hand in InDesign — always use styles.",
+   "links": [
+    {
+     "t": "How to use master pages",
+     "u": "https://www.youtube.com/watch?v=_87fd_FM5wY",
+     "k": "video",
+     "by": "Terry White",
+     "d": ""
+    },
+    {
+     "t": "Master text formatting with style sheets",
+     "u": "https://www.youtube.com/watch?v=gm9iH0o-Zsc",
+     "k": "video",
+     "by": "Terry White",
+     "d": ""
+    },
+    {
+     "t": "What is InDesign?",
+     "u": "https://www.youtube.com/watch?v=kNCaJkJuyBI",
+     "k": "video",
+     "by": "Gareth David Studio",
+     "d": "4 min"
+    },
+    {
+     "t": "InDesign for beginners — Ep 1/13",
+     "u": "https://www.youtube.com/watch?v=qTli6F69zdY",
+     "k": "video",
+     "by": "Gareth David Studio",
+     "d": "8 min"
+    },
+    {
+     "t": "Learn InDesign in 11 minutes",
+     "u": "https://www.youtube.com/watch?v=wF_fu1wcT0Y",
+     "k": "video",
+     "by": "LYH Studio",
+     "d": "11 min"
+    },
+    {
+     "t": "Tri-fold brochure step by step",
+     "u": "https://www.youtube.com/watch?v=Dge6p4tJvPA",
+     "k": "video",
+     "by": "LYH Studio",
+     "d": "16 min"
+    },
+    {
+     "t": "Design a magazine for print",
+     "u": "https://www.youtube.com/watch?v=oY3i_l_9rcU",
+     "k": "video",
+     "by": "Digital Design Made Easy",
+     "d": "13 min"
+    },
+    {
+     "t": "InDesign user guide",
+     "u": "https://helpx.adobe.com/indesign/desktop.html",
+     "k": "guide",
+     "by": "Adobe Help"
+    },
+    {
+     "t": "Parent pages",
+     "u": "https://helpx.adobe.com/indesign/desktop/create-and-organize-pages/create-and-manage-parent-pages/about-parent-pages.html",
+     "k": "guide",
+     "by": "Adobe Help"
+    },
+    {
+     "t": "Create and edit text styles",
+     "u": "https://helpx.adobe.com/indesign/desktop/format-and-style-text/text-styles/create-and-edit-text-styles.html",
+     "k": "guide",
+     "by": "Adobe Help"
+    },
+    {
+     "t": "Preflight panel",
+     "u": "https://helpx.adobe.com/indesign/desktop/print/preflight/configure-and-use-the-preflight-panel.html",
+     "k": "guide",
+     "by": "Adobe Help"
+    },
+    {
+     "t": "InDesign for beginners — Class 1 (Tamil)",
+     "u": "https://www.youtube.com/watch?v=ap0DWA6j67E",
+     "k": "tamil",
+     "by": "Varaikalai",
+     "d": "11 min"
+    },
+    {
+     "t": "Create master pages (Tamil)",
+     "u": "https://www.youtube.com/watch?v=LBMs9pnPJdE",
+     "k": "tamil",
+     "by": "at media tamil",
+     "d": "12 min"
+    },
+    {
+     "t": "Making and Breaking the Grid",
+     "u": "https://openlibrary.org/search?q=Making+and+Breaking+the+Grid+Timothy+Samara",
+     "k": "book",
+     "by": "Timothy Samara"
+    }
+   ]
+  },
+  {
+   "id": "video",
+   "group": "media",
+   "icon": "🎬",
+   "color": "#DC2626",
+   "title": "Video for Social Media",
+   "ta": "ரீல்ஸ் மற்றும் விளம்பர வீடியோ",
+   "session": "Session 13",
+   "summary": "Short promo reels in CapCut and Premiere Pro that match the brand.",
+   "points": [
+    "Vertical **9:16 (1080×1920)** for Reels / TikTok / Shorts; promos **15–30 s**.",
+    "Hook in the **first 2 seconds**; one message per video; end with a call to action.",
+    "**Cut on the beat** and vary shot length to control pacing.",
+    "Add **captions** — most people watch without sound.",
+    "Use brand colours, fonts and logo in every video (make a template).",
+    "Export **MP4 (H.264), 30 fps**."
+   ],
+   "tip": "Plan the video in 5 boxes on paper (hook → problem → product → proof → CTA) before editing.",
+   "links": [
+    {
+     "t": "Premiere Pro beginner intro guide",
+     "u": "https://www.youtube.com/watch?v=V5sENw2C97s",
+     "k": "video",
+     "by": "Justin Odisho",
+     "d": ""
+    },
+    {
+     "t": "Social media video edit — start to finish",
+     "u": "https://www.youtube.com/watch?v=Maq0GAnJqmI",
+     "k": "video",
+     "by": "Premiere Gal",
+     "d": "17 min"
+    },
+    {
+     "t": "Editing vertical videos in Premiere",
+     "u": "https://www.youtube.com/watch?v=5X45BtFkRNc",
+     "k": "video",
+     "by": "Premiere Gal",
+     "d": "17 min"
+    },
+    {
+     "t": "CapCut tutorial for beginners",
+     "u": "https://www.youtube.com/watch?v=j5_471mO14c",
+     "k": "video",
+     "by": "Metics Media",
+     "d": "14 min"
+    },
+    {
+     "t": "Learn CapCut in 10 minutes (PC & Mac)",
+     "u": "https://www.youtube.com/watch?v=ImKkcOE3y70",
+     "k": "video",
+     "by": "Gavin Herman",
+     "d": "10 min"
+    },
+    {
+     "t": "Editing hacks to improve pacing",
+     "u": "https://www.youtube.com/watch?v=fH_6iL2EmHM",
+     "k": "video",
+     "by": "Digital Spaghetti",
+     "d": "4 min"
+    },
+    {
+     "t": "CapCut official channel",
+     "u": "https://www.youtube.com/@CapCutOfficial/videos",
+     "k": "playlist",
+     "by": "CapCut"
+    },
+    {
+     "t": "CapCut tutorial for beginners",
+     "u": "https://www.capcut.com/resource/capcut-tutorial-for-beginners",
+     "k": "guide",
+     "by": "CapCut"
+    },
+    {
+     "t": "Premiere Pro user guide",
+     "u": "https://helpx.adobe.com/premiere/desktop.html",
+     "k": "guide",
+     "by": "Adobe Help"
+    },
+    {
+     "t": "Mastering CapCut — basic to advanced (Tamil)",
+     "u": "https://www.youtube.com/watch?v=BSTuxpc9FU0",
+     "k": "tamil",
+     "by": "Prakash",
+     "d": "1 h 13"
+    },
+    {
+     "t": "Premiere Pro in 30 minutes (Tamil)",
+     "u": "https://www.youtube.com/watch?v=mkhuTXGbC3I",
+     "k": "tamil",
+     "by": "Vignesh Ravi",
+     "d": "34 min"
+    }
+   ]
+  },
+  {
+   "id": "career",
+   "group": "career",
+   "icon": "💼",
+   "color": "#334155",
+   "title": "Portfolio & Freelance Career",
+   "ta": "போர்ட்ஃபோலியோ, கிளையன்ட், வருமானம்",
+   "session": "Session 14",
+   "summary": "Show your work, find clients, price fairly and get paid.",
+   "points": [
+    "Portfolio: **4–8 strong projects** beat 30 average ones.",
+    "Each project = a **case study**: brief, problem, process (sketches), final, mockups.",
+    "Platforms: **Behance** (portfolio), Dribbble, **Fiverr & Upwork** (gigs), LinkedIn.",
+    "Price by **value and scope**, not only hours. Take an advance (e.g. 50%).",
+    "Agree the number of **revisions in writing** and send a clear invoice.",
+    "Deliver organised files: AI / PDF / SVG, transparent PNG, JPG and colour codes."
+   ],
+   "tip": "Post your process, not just the final logo — clients hire people they can follow.",
+   "links": [
+    {
+     "t": "Graphic design portfolio review",
+     "u": "https://www.youtube.com/watch?v=13jsuMkJxMY",
+     "k": "video",
+     "by": "The Futur",
+     "d": ""
+    },
+    {
+     "t": "Make a case study that gets client work",
+     "u": "https://www.youtube.com/watch?v=31Uc5TA8ntA",
+     "k": "video",
+     "by": "The Futur",
+     "d": "12 min"
+    },
+    {
+     "t": "Pricing design work — the guide",
+     "u": "https://www.youtube.com/watch?v=RKXZ7t_RiOE",
+     "k": "video",
+     "by": "The Futur",
+     "d": "37 min"
+    },
+    {
+     "t": "Client onboarding — complete walkthrough",
+     "u": "https://www.youtube.com/watch?v=IfaPrQxPf-I",
+     "k": "video",
+     "by": "Flux Academy",
+     "d": "31 min"
+    },
+    {
+     "t": "Make money on Fiverr as a graphic designer",
+     "u": "https://www.youtube.com/watch?v=D3K_DSU3Jas",
+     "k": "video",
+     "by": "Nick Newsome",
+     "d": "13 min"
+    },
+    {
+     "t": "Design contracts & invoices (+template)",
+     "u": "https://www.youtube.com/watch?v=G2D5BPGnNjE",
+     "k": "video",
+     "by": "Jesse Nyberg",
+     "d": "18 min"
+    },
+    {
+     "t": "The Futur — playlists",
+     "u": "https://www.youtube.com/@thefutur/playlists",
+     "k": "playlist",
+     "by": "The Futur"
+    },
+    {
+     "t": "Behance — post your portfolio",
+     "u": "https://www.behance.net/",
+     "k": "tool",
+     "by": "Adobe"
+    },
+    {
+     "t": "Adobe Portfolio",
+     "u": "https://portfolio.adobe.com/",
+     "k": "tool",
+     "by": "Adobe"
+    },
+    {
+     "t": "Fiverr",
+     "u": "https://www.fiverr.com/",
+     "k": "tool",
+     "by": ""
+    },
+    {
+     "t": "Upwork",
+     "u": "https://www.upwork.com/",
+     "k": "tool",
+     "by": ""
+    },
+    {
+     "t": "Fiverr tutorial (Tamil)",
+     "u": "https://www.youtube.com/watch?v=7Tcr3sj1-K0",
+     "k": "tamil",
+     "by": "Whiteboard Nation",
+     "d": "23 min"
+    },
+    {
+     "t": "How to make money on Fiverr (Tamil)",
+     "u": "https://www.youtube.com/watch?v=Uv2cCPfI9gw",
+     "k": "tamil",
+     "by": "Karthik Murugavel",
+     "d": "54 min"
+    },
+    {
+     "t": "Show Your Work!",
+     "u": "https://openlibrary.org/search?q=Show+Your+Work%21+Austin+Kleon",
+     "k": "book",
+     "by": "Austin Kleon"
+    },
+    {
+     "t": "Graphic Artists Guild Handbook: Pricing & Ethical Guidelines",
+     "u": "https://openlibrary.org/search?q=Graphic+Artists+Guild+Handbook%3A+Pricing+%26+Ethical+Guidelines+Graphic+Artists+Guild",
+     "k": "book",
+     "by": "Graphic Artists Guild"
+    }
+   ]
+  },
+  {
+   "id": "print",
+   "group": "career",
+   "icon": "🖨️",
+   "color": "#0369A1",
+   "title": "Print & File Preparation",
+   "ta": "பிரிண்ட்டுக்கு கோப்புகளை சரியாக தயார் செய்தல்",
+   "session": "Extra",
+   "summary": "Avoid costly print mistakes: colour mode, resolution, bleed and file types.",
+   "points": [
+    "Screen = **RGB**. Print = **CMYK** at **300 PPI** at actual size.",
+    "**Bleed** 3 mm beyond the trim; keep text 3–5 mm inside (**safe zone**).",
+    "Outline text or embed fonts in the PDF.",
+    "Formats: **AI / EPS / SVG / PDF** = vector · **PSD** = layers · **JPG** = photos · **PNG** = transparency.",
+    "Sizes: A4 210×297 mm · A5 148×210 · A3 297×420 · card 90×55 mm.",
+    "Always print a **test proof** before the full run; ask the printer for their specs."
+   ],
+   "tip": "Zoom to 100% and check every image — if it looks soft on screen, it will look worse on paper.",
+   "links": [
+    {
+     "t": "RGB vs CMYK — why prints look dull",
+     "u": "https://www.youtube.com/watch?v=tGdIZPw-_ZY",
+     "k": "video",
+     "by": "Photoshop Training Channel",
+     "d": "5 min"
+    },
+    {
+     "t": "Trim size, bleed & safe zones",
+     "u": "https://www.youtube.com/watch?v=f1IRonXNkGw",
+     "k": "video",
+     "by": "Jason Ford",
+     "d": "3 min"
+    },
+    {
+     "t": "PPI vs DPI vs resolution",
+     "u": "https://www.youtube.com/watch?v=73o_UnmAeP0",
+     "k": "video",
+     "by": "PiXimperfect",
+     "d": "15 min"
+    },
+    {
+     "t": "Crop marks & PDF with bleed (Illustrator)",
+     "u": "https://www.youtube.com/watch?v=35VJp-iYuJA",
+     "k": "video",
+     "by": "Ashley N Cameron",
+     "d": "1 min"
+    },
+    {
+     "t": "Image file formats explained",
+     "u": "https://www.youtube.com/watch?v=WblPwVq9KnU",
+     "k": "video",
+     "by": "ExplainingComputers",
+     "d": "14 min"
+    },
+    {
+     "t": "Print-ready PDF from Canva",
+     "u": "https://www.youtube.com/watch?v=5JY9ajMrPrw",
+     "k": "video",
+     "by": "Crusoe Design Co.",
+     "d": "4 min"
+    },
+    {
+     "t": "Colour modes in Photoshop",
+     "u": "https://helpx.adobe.com/photoshop/desktop/adjust-color/choose-colors/color-modes-in-photoshop.html",
+     "k": "guide",
+     "by": "Adobe Help"
+    },
+    {
+     "t": "InDesign Preflight",
+     "u": "https://helpx.adobe.com/indesign/desktop/print/preflight/configure-and-use-the-preflight-panel.html",
+     "k": "guide",
+     "by": "Adobe Help"
+    }
+   ]
+  },
+  {
+   "id": "ai-tools",
+   "group": "kit",
+   "icon": "🤖",
+   "color": "#9333EA",
+   "title": "AI Tools for Designers",
+   "ta": "AI — உதவியாளர், டிசைனர் நீங்களே",
+   "session": "Extra",
+   "summary": "Use AI to speed up ideas and cleanup — while you stay the designer.",
+   "points": [
+    "AI is an **assistant**: ideas, backgrounds, cleanup, variations, upscaling.",
+    "**Adobe Firefly** is trained on licensed content — safer for commercial work.",
+    "Always check **hands, text, logos and small details** in AI images.",
+    "Never present AI output as fully your own; follow client and platform rules.",
+    "Logos should be **designed by you** — AI images cannot be trademarked easily."
+   ],
+   "tip": "Use AI for the boring 50% so you can spend time on the creative 50%.",
+   "links": [
+    {
+     "t": "Adobe Firefly",
+     "u": "https://firefly.adobe.com/",
+     "k": "tool",
+     "by": "Adobe"
+    },
+    {
+     "t": "Learn Adobe Firefly in 5 minutes",
+     "u": "https://www.youtube.com/watch?v=lt4k9lVnS1Y",
+     "k": "video",
+     "by": "Adobe Creative Cloud",
+     "d": "4 min"
+    },
+    {
+     "t": "Adobe Firefly tutorial (Tamil)",
+     "u": "https://www.youtube.com/watch?v=R4OostllLmI",
+     "k": "tamil",
+     "by": "Endless Knowledge",
+     "d": "13 min"
+    },
+    {
+     "t": "Generative Fill — 20 epic uses",
+     "u": "https://www.youtube.com/watch?v=NvUZIm083P8",
+     "k": "video",
+     "by": "PiXimperfect",
+     "d": "16 min"
+    },
+    {
+     "t": "Meet Canva Magic Studio",
+     "u": "https://www.youtube.com/watch?v=bVCRcNlY1yw",
+     "k": "video",
+     "by": "Canva",
+     "d": "2 min"
+    },
+    {
+     "t": "Remove.bg — remove backgrounds",
+     "u": "https://www.remove.bg/",
+     "k": "tool",
+     "by": ""
+    },
+    {
+     "t": "Upscayl — free AI upscaler",
+     "u": "https://www.upscayl.org/",
+     "k": "tool",
+     "by": ""
+    },
+    {
+     "t": "Vectorizer.AI — image to vector",
+     "u": "https://vectorizer.ai/",
+     "k": "tool",
+     "by": ""
+    },
+    {
+     "t": "Use Generative Fill",
+     "u": "https://helpx.adobe.com/photoshop/desktop/create-open-import-images/create-images/edit-images-with-generative-fill.html",
+     "k": "guide",
+     "by": "Adobe Help"
+    }
+   ]
+  },
+  {
+   "id": "free-apps",
+   "group": "kit",
+   "icon": "💻",
+   "color": "#16A34A",
+   "title": "Free Software & Practice Games",
+   "ta": "இலவச மென்பொருட்கள் & பயிற்சி விளையாட்டுகள்",
+   "session": "Extra",
+   "summary": "No Adobe at home? Keep practising with free tools — the skills transfer.",
+   "points": [
+    "**Photopea** (in the browser) works like Photoshop and opens PSD files.",
+    "**Affinity** is now free (by Canva): photo + vector + layout in one app.",
+    "**Inkscape** = free vector · **GIMP** = free raster · **Krita** = digital painting.",
+    "Train your eye daily with the **Method of Action** games: Bezier, Kern, Shape, Color."
+   ],
+   "tip": "15 minutes of practice every day beats one long session a week.",
+   "links": [
+    {
+     "t": "Photopea — free online editor",
+     "u": "https://www.photopea.com/",
+     "k": "tool",
+     "by": ""
+    },
+    {
+     "t": "Photopea tutorial in 13 minutes",
+     "u": "https://www.youtube.com/watch?v=a3aPaTNV5g4",
+     "k": "video",
+     "by": "Skills Factory",
+     "d": "13 min"
+    },
+    {
+     "t": "Affinity — now free (announcement)",
+     "u": "https://www.canva.com/newsroom/news/all-new-affinity/",
+     "k": "guide",
+     "by": "Canva"
+    },
+    {
+     "t": "Affinity for absolute beginners",
+     "u": "https://www.youtube.com/watch?v=18OOBNhEZ68",
+     "k": "video",
+     "by": "Will Paterson",
+     "d": "16 min"
+    },
+    {
+     "t": "Inkscape — free vector app",
+     "u": "https://inkscape.org/",
+     "k": "tool",
+     "by": ""
+    },
+    {
+     "t": "Inkscape tutorial in 13 minutes",
+     "u": "https://www.youtube.com/watch?v=rFYQW2DCM2I",
+     "k": "video",
+     "by": "Skills Factory",
+     "d": "14 min"
+    },
+    {
+     "t": "GIMP — free image editor",
+     "u": "https://www.gimp.org/",
+     "k": "tool",
+     "by": ""
+    },
+    {
+     "t": "Krita — free painting app",
+     "u": "https://krita.org/",
+     "k": "tool",
+     "by": ""
+    },
+    {
+     "t": "The Bezier Game",
+     "u": "https://bezier.method.ac/",
+     "k": "practice",
+     "by": "Method of Action"
+    },
+    {
+     "t": "Kern Type",
+     "u": "https://type.method.ac/",
+     "k": "practice",
+     "by": "Method of Action"
+    },
+    {
+     "t": "Shape Type",
+     "u": "https://shape.method.ac/",
+     "k": "practice",
+     "by": "Method of Action"
+    },
+    {
+     "t": "Color game",
+     "u": "https://color.method.ac/",
+     "k": "practice",
+     "by": "Method of Action"
+    }
+   ]
+  },
+  {
+   "id": "assets",
+   "group": "kit",
+   "icon": "🧰",
+   "color": "#0891B2",
+   "title": "Free Fonts, Photos, Icons & Mockups",
+   "ta": "இலவச வளங்கள் — சரியான லைசென்ஸுடன்",
+   "session": "Toolkit",
+   "summary": "Bookmark these — and always check the licence before using anything.",
+   "points": [
+    "Check the **licence**: free for commercial use? Is credit required?",
+    "**CC0** = use freely · **CC BY** = credit the author · **NC** = non-commercial only.",
+    "**Google Fonts** and **Fontshare** fonts are free for client work.",
+    "Keep a **licence.txt** note inside every client project folder."
+   ],
+   "tip": "Free download ≠ free to use. When in doubt, choose another asset.",
+   "links": [
+    {
+     "t": "Google Fonts",
+     "u": "https://fonts.google.com/",
+     "k": "tool",
+     "by": ""
+    },
+    {
+     "t": "Fontshare",
+     "u": "https://www.fontshare.com/",
+     "k": "tool",
+     "by": ""
+    },
+    {
+     "t": "Font Squirrel",
+     "u": "https://www.fontsquirrel.com/",
+     "k": "tool",
+     "by": ""
+    },
+    {
+     "t": "WhatTheFont",
+     "u": "https://www.myfonts.com/pages/whatthefont",
+     "k": "tool",
+     "by": ""
+    },
+    {
+     "t": "Pexels — photos",
+     "u": "https://www.pexels.com/",
+     "k": "tool",
+     "by": ""
+    },
+    {
+     "t": "Unsplash — photos",
+     "u": "https://unsplash.com/",
+     "k": "tool",
+     "by": ""
+    },
+    {
+     "t": "Pixabay — photos & vectors",
+     "u": "https://pixabay.com/",
+     "k": "tool",
+     "by": ""
+    },
+    {
+     "t": "Texturelabs — textures",
+     "u": "https://texturelabs.org/",
+     "k": "tool",
+     "by": ""
+    },
+    {
+     "t": "Freepik",
+     "u": "https://www.freepik.com/",
+     "k": "tool",
+     "by": ""
+    },
+    {
+     "t": "Vecteezy",
+     "u": "https://www.vecteezy.com/",
+     "k": "tool",
+     "by": ""
+    },
+    {
+     "t": "Flaticon — icons",
+     "u": "https://www.flaticon.com/",
+     "k": "tool",
+     "by": ""
+    },
+    {
+     "t": "Feather Icons",
+     "u": "https://feathericons.com/",
+     "k": "tool",
+     "by": ""
+    },
+    {
+     "t": "unDraw — illustrations",
+     "u": "https://undraw.co/",
+     "k": "tool",
+     "by": ""
+    },
+    {
+     "t": "Mockup World",
+     "u": "https://www.mockupworld.co/",
+     "k": "tool",
+     "by": ""
+    },
+    {
+     "t": "Unblast",
+     "u": "https://unblast.com/",
+     "k": "tool",
+     "by": ""
+    },
+    {
+     "t": "Mr.Mockup",
+     "u": "https://mrmockup.com/",
+     "k": "tool",
+     "by": ""
+    },
+    {
+     "t": "Pixeden freebies",
+     "u": "https://www.pixeden.com/free-graphics",
+     "k": "tool",
+     "by": ""
+    },
+    {
+     "t": "Creative Commons licences explained",
+     "u": "https://creativecommons.org/share-your-work/cclicenses/",
+     "k": "guide",
+     "by": "Creative Commons"
+    }
+   ]
+  },
+  {
+   "id": "inspire",
+   "group": "kit",
+   "icon": "🌟",
+   "color": "#E11D48",
+   "title": "Inspiration & Mood Boards",
+   "ta": "ஊக்கம் பெற — நகலெடுக்க அல்ல",
+   "session": "Toolkit",
+   "summary": "Look at great work every day — collect, analyse, then create your own.",
+   "points": [
+    "Collect references in **Pinterest boards** per project (mood board).",
+    "Ask **why** a design works: grid, colour, type, hierarchy?",
+    "Inspiration ≠ copying. Mix 3+ references and add your own idea.",
+    "Follow designers on **Behance & Dribbble** and save what you like."
+   ],
+   "tip": "Keep a “swipe file” folder of designs you love — study it before every project.",
+   "links": [
+    {
+     "t": "Behance",
+     "u": "https://www.behance.net/",
+     "k": "tool",
+     "by": "Adobe"
+    },
+    {
+     "t": "Dribbble",
+     "u": "https://dribbble.com/",
+     "k": "tool",
+     "by": ""
+    },
+    {
+     "t": "Pinterest",
+     "u": "https://www.pinterest.com/",
+     "k": "tool",
+     "by": ""
+    },
+    {
+     "t": "Logo Design Love (blog)",
+     "u": "https://www.logodesignlove.com/",
+     "k": "guide",
+     "by": "David Airey"
+    },
+    {
+     "t": "How I create mood boards",
+     "u": "https://www.youtube.com/watch?v=LS3oydx7Kss",
+     "k": "video",
+     "by": "Anik Jain",
+     "d": "18 min"
+    }
+   ]
+  },
+  {
+   "id": "books",
+   "group": "kit",
+   "icon": "📚",
+   "color": "#7C2D12",
+   "title": "Books & Free Libraries",
+   "ta": "வாசிக்க வேண்டிய புத்தகங்கள்",
+   "session": "Library",
+   "summary": "The classic design books — borrow free online or read previews.",
+   "points": [
+    "**Open Library**: create a free account to borrow digital books.",
+    "**Google Books**: search inside books and read preview pages.",
+    "Start with **The Non-Designer’s Design Book**, then Thinking with Type and Logo Design Love.",
+    "Read 10 pages a day — one book a month = 12 books a year."
+   ],
+   "tip": "Make notes in your own words and add sketches — that is how ideas stay.",
+   "links": [
+    {
+     "t": "Open Library (Internet Archive)",
+     "u": "https://openlibrary.org/",
+     "k": "tool",
+     "by": ""
+    },
+    {
+     "t": "Google Books",
+     "u": "https://books.google.com/",
+     "k": "tool",
+     "by": ""
+    },
+    {
+     "t": "Adobe Help Center — all apps",
+     "u": "https://helpx.adobe.com/support.html",
+     "k": "guide",
+     "by": "Adobe Help"
+    },
+    {
+     "t": "The Non-Designer's Design Book",
+     "u": "https://openlibrary.org/search?q=The+Non-Designer%27s+Design+Book+Robin+Williams",
+     "k": "book",
+     "by": "Robin Williams"
+    },
+    {
+     "t": "Thinking with Type (companion site)",
+     "u": "http://thinkingwithtype.com/",
+     "k": "book",
+     "by": "Ellen Lupton"
+    },
+    {
+     "t": "Practical Typography (free web book)",
+     "u": "https://practicaltypography.com/",
+     "k": "book",
+     "by": "Matthew Butterick"
+    },
+    {
+     "t": "Interaction of Color",
+     "u": "https://openlibrary.org/search?q=Interaction+of+Color+Josef+Albers",
+     "k": "book",
+     "by": "Josef Albers"
+    },
+    {
+     "t": "Grid Systems in Graphic Design",
+     "u": "https://openlibrary.org/search?q=Grid+Systems+in+Graphic+Design+Josef+M%C3%BCller-Brockmann",
+     "k": "book",
+     "by": "Josef Müller-Brockmann"
+    },
+    {
+     "t": "Making and Breaking the Grid",
+     "u": "https://openlibrary.org/search?q=Making+and+Breaking+the+Grid+Timothy+Samara",
+     "k": "book",
+     "by": "Timothy Samara"
+    },
+    {
+     "t": "Logo Design Love",
+     "u": "https://openlibrary.org/search?q=Logo+Design+Love+David+Airey",
+     "k": "book",
+     "by": "David Airey"
+    },
+    {
+     "t": "Designing Brand Identity",
+     "u": "https://openlibrary.org/search?q=Designing+Brand+Identity+Alina+Wheeler",
+     "k": "book",
+     "by": "Alina Wheeler"
+    },
+    {
+     "t": "Understanding Exposure",
+     "u": "https://openlibrary.org/search?q=Understanding+Exposure+Bryan+Peterson",
+     "k": "book",
+     "by": "Bryan Peterson"
+    },
+    {
+     "t": "Show Your Work!",
+     "u": "https://openlibrary.org/search?q=Show+Your+Work%21+Austin+Kleon",
+     "k": "book",
+     "by": "Austin Kleon"
+    }
+   ]
+  },
+  {
+   "id": "class",
+   "group": "career",
+   "icon": "🗂️",
+   "color": "#475569",
+   "title": "Class Files & Notes",
+   "ta": "வகுப்புக் கோப்புகள் — ஆசிரியர் சேர்ப்பார்",
+   "session": "Our class",
+   "summary": "Slides, briefs, sample answers and notes from our diploma sessions.",
+   "points": [
+    "Your teacher adds class files here (Google Drive / PDF links).",
+    "Save useful files with the ★ button so you can find them fast.",
+    "Add your own notes and links in **My Links** — they stay on your phone."
+   ],
+   "tip": "Download important files to your phone/Drive — links can change after the course.",
+   "links": []
+  }
+ ]
+}

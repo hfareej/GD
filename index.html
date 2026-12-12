@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Design Resource Hub · Diploma in Graphic Design</title>
+<meta name="description" content="Tutorials, guides, books and tools for the Diploma in Graphic Design — organised by topic.">
+<meta name="theme-color" content="#16151A">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+Tamil:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F5F2EC;--card:#FFFFFF;--ink:#16151A;--mute:#6B6873;--line:#E7E2D9;--soft:#EFEAE1;--acc:#FF5A36;--acc2:#7C3AED;--r:16px;--sh:0 1px 2px rgba(22,21,26,.05),0 6px 18px -10px rgba(22,21,26,.18);
+--f:'Plus Jakarta Sans','Noto Sans Tamil',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;--ft:'Noto Sans Tamil','Plus Jakarta Sans',system-ui,sans-serif}
+[data-theme=dark]{--bg:#121116;--card:#1C1B22;--ink:#F3F1EC;--mute:#A09CA8;--line:#2C2A33;--soft:#24222B;--sh:0 1px 2px rgba(0,0,0,.3),0 8px 22px -12px rgba(0,0,0,.6)}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{font-family:var(--f);background:var(--bg);color:var(--ink);font-size:15px;line-height:1.45;min-height:100vh;padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+.ta{font-family:var(--ft)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+/* header */
+header{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;gap:12px;height:62px}
+.logo{display:flex;align-items:center;gap:10px;min-width:0;flex:none}
+.logo svg{flex:none}
+.logo b{display:block;font-weight:800;font-size:16px;letter-spacing:-.2px;line-height:1.1}
+.logo small{display:block;font-size:11.5px;color:var(--mute);font-weight:600;white-space:nowrap}
+.search{flex:1;position:relative;max-width:520px;margin-left:auto}
+.search input{width:100%;height:42px;border-radius:12px;border:1px solid var(--line);background:var(--card);padding:0 14px 0 40px;font-size:14.5px;outline:none;transition:border .2s,box-shadow .2s}
+.search input:focus{border-color:var(--acc);box-shadow:0 0 0 4px color-mix(in srgb,var(--acc) 18%,transparent)}
+.search svg{position:absolute;left:13px;top:12px;opacity:.5}
+.ib{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;flex:none;color:var(--ink)}
+.ib:hover{background:var(--soft)}
+@media(max-width:640px){.logo small{display:none}.hd{gap:8px}.logo b{font-size:15px}.hide-s{display:none}}
+@media(max-width:420px){.logo b span{display:none}}
+/* bottom nav */
+nav.bn{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(10px + env(safe-area-inset-bottom));z-index:40;display:flex;gap:4px;background:var(--ink);padding:6px;border-radius:20px;box-shadow:0 12px 30px -10px rgba(0,0,0,.45)}
+nav.bn a{white-space:nowrap;display:flex;flex-direction:column;align-items:center;gap:2px;padding:7px 14px 6px;border-radius:14px;color:color-mix(in srgb,var(--bg) 70%,transparent);font-size:10.5px;font-weight:700;letter-spacing:.2px;min-width:64px}
+nav.bn a.on{background:var(--bg);color:var(--ink)}
+nav.bn a svg{width:20px;height:20px}
+nav.bn .n{position:absolute;margin:-4px 0 0 18px;background:var(--acc);color:#fff;font-size:9.5px;border-radius:8px;padding:0 5px;line-height:15px}
+/* home */
+.hero{margin:18px 0 6px;border-radius:22px;padding:22px;background:var(--ink);color:var(--bg);position:relative;overflow:hidden}
+.hero h1{font-size:clamp(22px,4.6vw,34px);line-height:1.12;font-weight:800;letter-spacing:-.6px;max-width:640px}
+.hero p{margin-top:8px;opacity:.75;font-size:14px;max-width:560px}
+.hero .ta{opacity:.9;font-size:13.5px;margin-top:6px}
+.stats{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.stats span{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.14);padding:6px 11px;border-radius:30px;font-size:12.5px;font-weight:700}
+.stats span b{color:#FFB199}
+.hero .sw{position:absolute;right:-30px;top:-30px;width:200px;height:200px;opacity:.9;pointer-events:none}
+@media(max-width:640px){.hero .sw{width:120px;height:120px;right:-44px;top:-44px;opacity:.55}.hero p,.hero h1{padding-right:34px}nav.bn a{min-width:58px;padding:7px 10px 6px}}
+.hero>*:not(.sw){position:relative}
+.resume{margin-top:14px;display:inline-flex;align-items:center;gap:8px;background:var(--bg);color:var(--ink);padding:9px 14px;border-radius:12px;font-weight:700;font-size:13px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:14px 0 4px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;padding:8px 14px;border-radius:30px;background:var(--card);border:1px solid var(--line);font-weight:700;font-size:13px;white-space:nowrap}
+.chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip i{font-style:normal;opacity:.55;font-weight:600;margin-left:4px}
+.sec{margin-top:22px}
+.sec h2{font-size:18px;font-weight:800;letter-spacing:-.3px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.sec h2 .ta{font-size:13px;font-weight:600;color:var(--mute);letter-spacing:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px;margin-top:12px}
+@media(max-width:400px){.grid{grid-template-columns:1fr 1fr;gap:10px}}
+.tile{position:relative;background:var(--card);border-radius:var(--r);padding:14px;box-shadow:var(--sh);border:1px solid var(--line);display:flex;flex-direction:column;gap:8px;min-height:150px;transition:transform .18s,box-shadow .18s;overflow:hidden}
+.tile:hover{transform:translateY(-2px)}
+.tile:active{transform:scale(.98)}
+.tile .em{width:44px;height:44px;border-radius:13px;display:grid;place-items:center;font-size:23px;background:color-mix(in srgb,var(--c) 15%,var(--card))}
+.tile h3{font-size:14.5px;font-weight:800;line-height:1.22;letter-spacing:-.2px}
+.tile .ta{font-size:11.5px;color:var(--mute);line-height:1.4}
+.tile .ft{margin-top:auto;display:flex;justify-content:space-between;align-items:center;font-size:11px;font-weight:700;color:var(--mute)}
+.tile .ft b{color:var(--c)}
+.tile:before{content:"";position:absolute;right:-26px;top:-26px;width:70px;height:70px;border-radius:50%;background:var(--c);opacity:.08}
+.tile.add{border:2px dashed var(--line);box-shadow:none;align-items:center;justify-content:center;color:var(--mute);font-weight:700;background:transparent}
+/* topic */
+.back{display:inline-flex;align-items:center;gap:6px;margin:16px 0 0;font-weight:700;font-size:13.5px;color:var(--mute);padding:6px 10px 6px 4px;border-radius:10px}
+.back:hover{background:var(--soft)}
+.th{margin-top:10px;border-radius:22px;padding:22px;position:relative;overflow:hidden;background:linear-gradient(135deg,var(--c),color-mix(in srgb,var(--c) 55%,#000));color:#fff}
+.th .em{font-size:36px;width:62px;height:62px;border-radius:18px;background:rgba(255,255,255,.18);display:grid;place-items:center}
+.th h1{font-size:clamp(22px,4.4vw,32px);font-weight:800;letter-spacing:-.5px;margin-top:12px;line-height:1.12}
+.th .ta{font-size:14px;opacity:.92;margin-top:4px}
+.th p{font-size:14px;opacity:.85;margin-top:8px;max-width:640px}
+.th .meta{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.th .meta span,.th .meta button{background:rgba(255,255,255,.18);padding:6px 11px;border-radius:30px;font-size:12px;font-weight:700;color:#fff;display:inline-flex;gap:6px;align-items:center}
+.th:after{content:"";position:absolute;right:-60px;bottom:-60px;width:220px;height:220px;border-radius:50%;border:30px solid rgba(255,255,255,.1)}
+.kn{margin-top:14px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sh);overflow:hidden}
+.kn summary{list-style:none;cursor:pointer;padding:14px 16px;display:flex;align-items:center;gap:10px;font-weight:800;font-size:15px}
+.kn summary::-webkit-details-marker{display:none}
+.kn summary .ta{font-size:12.5px;color:var(--mute);font-weight:600}
+.kn summary .chev{margin-left:auto;transition:transform .2s}
+.kn[open] summary .chev{transform:rotate(180deg)}
+.kn ol{list-style:none;counter-reset:k;padding:0 16px 6px;display:grid;gap:10px}
+.kn li{counter-increment:k;display:grid;grid-template-columns:26px 1fr;gap:10px;font-size:14px;line-height:1.5}
+.kn li:before{content:counter(k);width:24px;height:24px;border-radius:8px;background:color-mix(in srgb,var(--c) 14%,var(--card));color:var(--c);font-weight:800;font-size:12px;display:grid;place-items:center;margin-top:1px}
+.kn li b{font-weight:800}
+.tip{margin:10px 16px 16px;padding:12px 14px;border-radius:12px;background:color-mix(in srgb,var(--c) 10%,var(--card));border-left:4px solid var(--c);font-size:13.5px;font-weight:600}
+.tip b{color:var(--c);font-size:11px;letter-spacing:1.2px;text-transform:uppercase;display:block;margin-bottom:2px}
+.lh{display:flex;align-items:center;justify-content:space-between;margin-top:22px;gap:10px}
+.lh h2{font-size:17px;font-weight:800}
+/* link cards */
+.lgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px;margin-top:10px}
+@media(max-width:400px){.lgrid{grid-template-columns:1fr 1fr;gap:10px}}
+.lk{position:relative;background:var(--card);border-radius:14px;border:1px solid var(--line);box-shadow:var(--sh);overflow:hidden;display:flex;flex-direction:column;transition:transform .18s}
+.lk:hover{transform:translateY(-2px)}
+.lk:active{transform:scale(.98)}
+.lk .vis{aspect-ratio:16/9;position:relative;display:grid;place-items:center;background:color-mix(in srgb,var(--tc) 14%,var(--card));overflow:hidden}
+.lk .vis img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.lk .vis .big{width:42px;height:42px;border-radius:12px;background:var(--tc);color:#fff;display:grid;place-items:center;box-shadow:0 6px 14px -6px var(--tc)}
+.lk .vis .dom{position:absolute;left:8px;bottom:6px;font-size:10px;font-weight:700;color:var(--tc);letter-spacing:.2px;max-width:85%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lk .badge{position:absolute;left:7px;top:7px;background:var(--tc);color:#fff;font-size:10px;font-weight:800;padding:2px 7px;border-radius:6px;letter-spacing:.3px;z-index:2}
+.lk .dur{position:absolute;right:7px;bottom:7px;background:rgba(0,0,0,.78);color:#fff;font-size:10.5px;font-weight:700;padding:1px 6px;border-radius:5px;z-index:2}
+.lk .play{position:absolute;width:38px;height:38px;border-radius:50%;background:rgba(0,0,0,.55);display:grid;place-items:center;z-index:1}
+.lk .tx{padding:9px 11px 11px;display:flex;flex-direction:column;gap:3px;flex:1}
+.lk .tx b{font-size:13px;font-weight:700;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.lk .tx small{font-size:11px;color:var(--mute);font-weight:600;margin-top:auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lk .tx .tt{font-size:10.5px;color:var(--mute);font-weight:700}
+.star{position:absolute;right:6px;top:6px;z-index:3;width:30px;height:30px;border-radius:9px;background:rgba(0,0,0,.45);color:#fff;display:grid;place-items:center;backdrop-filter:blur(6px)}
+.star.on{background:#FFC53D;color:#3a2a00}
+.ed{position:absolute;right:6px;bottom:6px;z-index:3;width:30px;height:30px;border-radius:9px;background:var(--ink);color:var(--bg);display:grid;place-items:center}
+.lk.add{border:2px dashed var(--line);box-shadow:none;background:transparent;display:grid;place-items:center;min-height:150px;color:var(--mute);font-weight:700;gap:6px;text-align:center}
+.empty{padding:28px 18px;text-align:center;color:var(--mute);background:var(--card);border-radius:var(--r);border:1px dashed var(--line);margin-top:12px;font-size:14px}
+.empty b{display:block;color:var(--ink);font-size:16px;margin-bottom:4px}
+/* my links form */
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;box-shadow:var(--sh);margin-top:14px}
+.panel h3{font-size:15px;font-weight:800;margin-bottom:10px}
+.fld{display:grid;gap:5px;margin-bottom:10px}
+.fld label{font-size:12px;font-weight:700;color:var(--mute)}
+.fld input,.fld select,.fld textarea{width:100%;border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:10px 12px;font-size:14px;outline:none}
+.fld textarea{min-height:90px;resize:vertical;line-height:1.5}
+.fld input:focus,.fld select:focus,.fld textarea:focus{border-color:var(--acc)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.row{grid-template-columns:1fr}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;height:40px;padding:0 16px;border-radius:11px;font-weight:700;font-size:13.5px;background:var(--ink);color:var(--bg)}
+.btn.acc{background:var(--acc);color:#fff}
+.btn.gh{background:var(--soft);color:var(--ink)}
+.btn.red{background:#DC2626;color:#fff}
+.btns{display:flex;gap:8px;flex-wrap:wrap}
+.note{font-size:12.5px;color:var(--mute);margin-top:8px;line-height:1.5}
+/* modal */
+.mb{position:fixed;inset:0;background:rgba(10,10,14,.55);z-index:60;display:none;align-items:flex-end;justify-content:center;padding:0}
+.mb.on{display:flex}
+.md{background:var(--card);width:100%;max-width:560px;max-height:92vh;overflow:auto;border-radius:22px 22px 0 0;padding:20px 18px calc(20px + env(safe-area-inset-bottom));animation:up .22s ease}
+@media(min-width:700px){.mb{align-items:center}.md{border-radius:22px}}
+@keyframes up{from{transform:translateY(30px);opacity:0}}
+.md h3{font-size:18px;font-weight:800;margin-bottom:4px;display:flex;align-items:center;justify-content:space-between}
+.md .sub{font-size:13px;color:var(--mute);margin-bottom:14px}
+.menu a,.menu button{display:flex;width:100%;align-items:center;gap:12px;padding:13px 6px;border-bottom:1px solid var(--line);font-weight:700;font-size:14.5px;text-align:left}
+.menu a small,.menu button small{display:block;font-weight:500;font-size:12px;color:var(--mute)}
+/* edit bar */
+.ebar{position:sticky;top:62px;z-index:25;background:#FFC53D;color:#2a1f00;display:none}
+.ebar.on{display:block}
+.ebar .wrap{display:flex;align-items:center;gap:8px;min-height:48px;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
+.ebar b{font-size:13px;margin-right:auto}
+.ebar .btn{height:34px;font-size:12.5px;padding:0 12px}
+.ebar .btn.gh{background:rgba(0,0,0,.1);color:#2a1f00}
+.toast{position:fixed;left:50%;bottom:calc(92px + env(safe-area-inset-bottom));transform:translateX(-50%) translateY(20px);background:var(--ink);color:var(--bg);padding:11px 16px;border-radius:12px;font-weight:700;font-size:13.5px;opacity:0;transition:.25s;z-index:80;max-width:90vw;text-align:center;pointer-events:none}
+.toast.on{opacity:1;transform:translateX(-50%)}
+.hl{background:color-mix(in srgb,var(--acc) 25%,transparent);border-radius:3px}
+.sr h3{font-size:13px;color:var(--mute);font-weight:800;letter-spacing:1px;text-transform:uppercase;margin:18px 0 0}
+.kres{display:grid;gap:8px;margin-top:10px}
+.kres a{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:11px 13px;font-size:13.5px;display:grid;gap:3px}
+.kres a small{color:var(--mute);font-weight:700;font-size:11.5px}
+footer{margin:34px 0 10px;text-align:center;font-size:12px;color:var(--mute);line-height:1.6}
+.eg{display:inline-flex;gap:4px}
+.sech{display:flex;gap:6px;align-items:center}
+.mini{font-size:11.5px;font-weight:700;padding:4px 9px;border-radius:8px;background:var(--soft)}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap hd">
+    <a class="logo" href="#/">
+      <svg width="38" height="38" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#16151A"/><circle cx="22" cy="24" r="10" fill="#FF5A36"/><rect x="34" y="14" width="18" height="18" rx="4" fill="#FFC53D"/><path d="M12 50 L26 34 L38 50Z" fill="#7C3AED"/><rect x="40" y="38" width="12" height="12" rx="6" fill="#22C3A6"/></svg>
+      <div><b>Design <span>Resource </span>Hub</b><small id="sub">Diploma in Graphic Design</small></div>
+    </a>
+    <label class="search"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Search tutorials, tools, books…" autocomplete="off"></label>
+    <button class="ib hide-s" id="bTheme" title="Light / dark"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+    <button class="ib" id="bMenu" title="Menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg></button>
+  </div>
+</header>
+<div class="ebar" id="ebar"><div class="wrap">
+  <b id="ebTxt">✏️ Editing mode</b>
+  <button class="btn" id="bPublish">⬆ Publish to everyone</button>
+  <button class="btn gh" id="bDl">⬇ data.json</button>
+  <button class="btn gh" id="bDiscard">Discard</button>
+  <button class="btn gh" id="bExit">Exit</button>
+</div></div>
+<main class="wrap" id="app"></main>
+<nav class="bn" id="bn">
+  <a href="#/" data-r="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Topics</a>
+  <a href="#/tamil" data-r="tamil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="4"/><path d="m10 9 5 3-5 3z" fill="currentColor"/></svg>தமிழ்</a>
+  <a href="#/saved" data-r="saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg>Saved<span class="n" id="nSaved" hidden></span></a>
+  <a href="#/my" data-r="my"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M12 8v8M8 12h8"/></svg>My Links</a>
+</nav>
+<div class="mb" id="mb"><div class="md" id="md"></div></div>
+<div class="toast" id="toast"></div>
+<input type="file" id="fileIn" accept=".json,application/json" hidden>
+<script id="seed" type="application/json">{"meta":{"title":"Design Resource Hub","subtitle":"Diploma in Graphic Design","instructor":"S.Husnih Farij (SLTS)","version":1,"updated":"2026-12-12"},"groups":[{"id":"found","name":"Foundations","ta":"அடிப்படைகள்"},{"id":"ps","name":"Photoshop","ta":"ராஸ்டர் எடிட்டிங்"},{"id":"ai","name":"Illustrator","ta":"வெக்டர் டிசைன்"},{"id":"brand","name":"Logo & Branding","ta":"லோகோ & பிராண்டிங்"},{"id":"media","name":"Photo · Layout · Video","ta":"புகைப்படம் · லேஅவுட் · வீடியோ"},{"id":"career","name":"Print & Career","ta":"பிரிண்ட் & தொழில்"},{"id":"kit","name":"Designer Toolkit","ta":"டிசைனர் கருவிப்பெட்டி"}],"topics":[{"id":"fundamentals","group":"found","icon":"🎯","color":"#E8553D","title":"Design Fundamentals","ta":"நல்ல டிசைனின் அடிப்படை விதிகள்","session":"Session 1","summary":"The principles behind every good design — before any software.","points":["**CRAP** = Contrast, Repetition, Alignment, Proximity — the 4 core principles.","Add **Balance, Hierarchy, White space, Unity** — together the “8 pillars”.","**Hierarchy**: decide what people see 1st, 2nd and 3rd using size, colour and weight.","**White space** is not empty space — it lets the design breathe and look premium.","Good design sends **one clear message**; bad design shouts everything at once.","**Squint test**: blur your eyes — the most important element should still stand out."],"tip":"Less but better — remove one element before you add another.","links":[{"t":"Beginning Graphic Design: Fundamentals","u":"https://www.youtube.com/watch?v=YqQx75OPRa0","k":"video","by":"GCFLearnFree","d":"6 min"},{"t":"Beginning Graphic Design — full series","u":"https://www.youtube.com/playlist?list=PLpQQipWcxwt9U7qgyYkvNH3Mp8XHXCMmQ","k":"playlist","by":"GCFLearnFree"},{"t":"Beginners Guide to Graphic Design (45 episodes)","u":"https://www.youtube.com/watch?v=WONZVnlam6U","k":"video","by":"Gareth David Studio","d":""},{"t":"Learn Graphic Design — playlist","u":"https://www.youtube.com/playlist?list=PLYfCBK8IplO79DPi9HN8IvXnDchG46dao","k":"playlist","by":"Gareth David Studio"},{"t":"The Principles of Design — free course","u":"https://www.youtube.com/watch?v=9EPTM91TBDU","k":"video","by":"Envato","d":"22 min"},{"t":"Understanding the Principles of Design","u":"https://www.youtube.com/watch?v=UmHMVU6dceA","k":"video","by":"Canva","d":"10 min"},{"t":"C.R.A.P. design principles","u":"https://www.youtube.com/watch?v=uwNClNmekGU","k":"video","by":"Jesse Showalter","d":"9 min"},{"t":"Amateur vs Pro: before & after examples","u":"https://www.youtube.com/watch?v=xzyvO71XEaA","k":"video","by":"Satori Graphics","d":"9 min"},{"t":"Master minimal design","u":"https://www.youtube.com/watch?v=CuKPfODOsnA","k":"video","by":"Satori Graphics","d":"12 min"},{"t":"Principles of Design (Tamil)","u":"https://www.youtube.com/watch?v=PBDia-owCPs","k":"tamil","by":"Adobe Tamizha","d":"15 min"},{"t":"What is Graphic Designing? (Tamil)","u":"https://www.youtube.com/watch?v=6C1tPe2r24M","k":"tamil","by":"Allen Anderson","d":"7 min"},{"t":"Canva Design School","u":"https://www.canva.com/designschool/","k":"guide","by":"Canva"},{"t":"The Non-Designer's Design Book","u":"https://openlibrary.org/search?q=The+Non-Designer%27s+Design+Book+Robin+Williams","k":"book","by":"Robin Williams"}]},{"id":"colour","group":"found","icon":"🎨","color":"#D946A8","title":"Colour Theory","ta":"நிறங்களின் மொழியும் உளவியலும்","session":"Session 2","summary":"Choose colours with a reason: harmony, mood and contrast.","points":["**RGB** = screens (light). **CMYK** = print (ink). Design in the mode of the final output.","Harmonies: **complementary** (opposites), **analogous** (neighbours), **triadic**, **monochrome**.","**Hue** = the colour · **Saturation** = intensity · **Value** = light or dark.","**60-30-10 rule**: 60% main/background, 30% secondary, 10% accent.","Psychology: red = energy, blue = trust, green = nature, yellow = optimism, black = luxury — culture changes meaning.","Check text **contrast**: at least 4.5 : 1 for normal text (WCAG)."],"tip":"Build your palette from one strong brand colour, then add a neutral and one accent.","links":[{"t":"'Colour' — visual element of design","u":"https://www.youtube.com/watch?v=byDNMLTuOqI","k":"video","by":"Gareth David Studio","d":""},{"t":"The only colour theory video you need","u":"https://www.youtube.com/watch?v=HKtTNOgfhAU","k":"video","by":"Satori Graphics","d":"32 min"},{"t":"The psychology of colour in design","u":"https://www.youtube.com/watch?v=6Ten8xjkXhw","k":"video","by":"Lindsay Marsh","d":"9 min"},{"t":"Adobe Color — colour wheel","u":"https://color.adobe.com/","k":"tool","by":"Adobe"},{"t":"Coolors — palette generator","u":"https://coolors.co/","k":"tool","by":""},{"t":"Color Hunt — curated palettes","u":"https://colorhunt.co/","k":"tool","by":""},{"t":"WebAIM contrast checker","u":"https://webaim.org/resources/contrastchecker/","k":"tool","by":""},{"t":"Color game — train your eye","u":"https://color.method.ac/","k":"practice","by":"Method of Action"},{"t":"Colour modes in Photoshop","u":"https://helpx.adobe.com/photoshop/desktop/adjust-color/choose-colors/color-modes-in-photoshop.html","k":"guide","by":"Adobe Help"},{"t":"Interaction of Color","u":"https://openlibrary.org/search?q=Interaction+of+Color+Josef+Albers","k":"book","by":"Josef Albers"}]},{"id":"type","group":"found","icon":"🔤","color":"#7C3AED","title":"Typography","ta":"எழுத்துருக்களை சரியாகப் பயன்படுத்துவது","session":"Session 2","summary":"Fonts carry the voice of a design — choose, pair and space them well.","points":["Families: **Serif** (classic, trust) · **Sans-serif** (modern, clean) · **Script** · **Display**.","Anatomy: baseline, x-height, cap height, ascender, descender.","**Kerning** = space between 2 letters · **Tracking** = all letters · **Leading** = between lines.","Pair max **2 fonts**: one for headings, one for body — make them contrast.","Create hierarchy with **size, weight and colour**, not with 5 different fonts.","Body text reads best at **45–75 characters** per line."],"tip":"Never stretch or squash type — choose a condensed or wide font instead.","links":[{"t":"Beginning Graphic Design: Typography","u":"https://www.youtube.com/watch?v=sByzHoiYFX0","k":"video","by":"GCFLearnFree","d":""},{"t":"The anatomy of typography","u":"https://www.youtube.com/watch?v=DnscuBj4eGM","k":"video","by":"Lindsay Marsh","d":"7 min"},{"t":"Typography terms A to Z","u":"https://www.youtube.com/watch?v=WzVl_ATHUQ0","k":"video","by":"The Futur","d":"3 min"},{"t":"Kerning, tracking & leading","u":"https://www.youtube.com/watch?v=wn4gBoAzTmA","k":"video","by":"Envato","d":"2 min"},{"t":"Font pairing — use these instead","u":"https://www.youtube.com/watch?v=kew6UGCaPQs","k":"video","by":"Satori Graphics","d":"5 min"},{"t":"10 tips for pairing fonts","u":"https://www.youtube.com/watch?v=q3oI4G3zJa8","k":"video","by":"tutvid","d":"11 min"},{"t":"Google Fonts Knowledge","u":"https://fonts.google.com/knowledge","k":"guide","by":"Google Fonts"},{"t":"Kern Type — kerning game","u":"https://type.method.ac/","k":"practice","by":"Method of Action"},{"t":"Fontpair — font combinations","u":"https://fontpair.co/","k":"tool","by":""},{"t":"WhatTheFont — identify a font","u":"https://www.myfonts.com/pages/whatthefont","k":"tool","by":"MyFonts"},{"t":"Thinking with Type (companion site)","u":"http://thinkingwithtype.com/","k":"book","by":"Ellen Lupton"},{"t":"Practical Typography (free web book)","u":"https://practicaltypography.com/","k":"book","by":"Matthew Butterick"}]},{"id":"canva","group":"found","icon":"✨","color":"#00A3C4","title":"Canva","ta":"வேகமான டிசைன்களுக்கு Canva","session":"Session 1","summary":"Fast, template-based design for social media, print and presentations.","points":["Start with the **right size**: Post 1080×1080, Story 1080×1920, A4 for print.","Set up a **Brand Kit** once — logo, colours, fonts — and reuse it everywhere.","Templates are a **starting point**: change layout, colours and photos to make it yours.","Use alignment guides, grids and **Group** (Ctrl+G) to keep things tidy.","Download **PNG** for social media, **PDF Print** (crop marks & bleed) for printing.","Canva = speed. Photoshop / Illustrator = full control. A designer knows both."],"tip":"Make one template per brand (post, story, cover) and reuse it — consistency builds brands.","links":[{"t":"Canva Design School (courses)","u":"https://www.canva.com/designschool/","k":"guide","by":"Canva"},{"t":"Design School — Design Basics","u":"https://www.youtube.com/playlist?list=PLATYfhN6gQz_DV_fLJoK3f3psMwiUFxSd","k":"playlist","by":"Canva"},{"t":"Canva official playlists","u":"https://www.youtube.com/@canva/playlists","k":"playlist","by":"Canva"},{"t":"Canva free 2-hour masterclass","u":"https://www.youtube.com/watch?v=Llnmf5BXLBA","k":"video","by":"Bring Your Own Laptop","d":"2 h"},{"t":"Master Canva in 15 minutes","u":"https://www.youtube.com/watch?v=jzWxBuvwuwQ","k":"video","by":"Aurelius Tjin","d":"16 min"},{"t":"Create a Brand Kit in Canva","u":"https://www.youtube.com/watch?v=W9iG20uB7IY","k":"video","by":"Roger Coles","d":"12 min"},{"t":"Coffee ad poster in Canva","u":"https://www.youtube.com/watch?v=AMBhxwZQFjk","k":"video","by":"GraFeeXa","d":"9 min"},{"t":"Export a print-ready PDF from Canva","u":"https://www.youtube.com/watch?v=5JY9ajMrPrw","k":"video","by":"Crusoe Design Co.","d":"4 min"},{"t":"Meet Magic Studio (Canva AI)","u":"https://www.youtube.com/watch?v=bVCRcNlY1yw","k":"video","by":"Canva","d":"2 min"},{"t":"Canva full course in Tamil","u":"https://www.youtube.com/watch?v=-q5LoLMFMIc","k":"tamil","by":"Elite Ashwin","d":"1 h 12"}]},{"id":"ps-basics","group":"ps","icon":"🖼️","color":"#1F7AE0","title":"Photoshop Basics & Selections","ta":"லேயர்கள், செலக்ஷன், பென் டூல்","session":"Session 2–3","summary":"Layers, selections and the Pen tool — the core of every Photoshop job.","points":["Photoshop works with **pixels** (raster). Work **non-destructively**: layers, masks, adjustment layers.","Save **PSD** to keep layers; export **JPG/PNG** to share.","Selections: **Object / Quick Selection** = fast · **Pen tool** = clean product edges · **Select & Mask** = hair.","**Free Transform** = Ctrl+T. Name and group your layers.","Shortcuts: V move · B brush · Ctrl+J duplicate · [ ] brush size · Ctrl+Z undo."],"tip":"Duplicate the background (Ctrl+J) before editing — keep the original safe.","links":[{"t":"Photoshop for complete beginners — Lesson 1","u":"https://www.youtube.com/watch?v=xTzvQkOll2U","k":"video","by":"PiXimperfect","d":"46 min"},{"t":"Basics of Photoshop — fundamentals","u":"https://www.youtube.com/playlist?list=PLLlSBGLVsEPJbnaQBoiFubS1FcEGcUZ0-","k":"playlist","by":"PiXimperfect"},{"t":"Master layers — Lesson 2","u":"https://www.youtube.com/watch?v=unCS9syPJjg","k":"video","by":"PiXimperfect","d":"49 min"},{"t":"Master the Pen tool in 30 minutes","u":"https://www.youtube.com/watch?v=5kAQUNFZJXY","k":"video","by":"PiXimperfect","d":"32 min"},{"t":"Master hair selection","u":"https://www.youtube.com/watch?v=ek6ip2_GdYQ","k":"video","by":"PiXimperfect","d":"28 min"},{"t":"Select and Mask workspace","u":"https://www.youtube.com/watch?v=vUqP4WJ-vTc","k":"video","by":"PHLEARN","d":"18 min"},{"t":"Customise your workspace","u":"https://www.youtube.com/watch?v=I8oTFIOwgBE","k":"video","by":"PHLEARN","d":"17 min"},{"t":"Essential Photoshop shortcuts","u":"https://www.youtube.com/watch?v=ZnhL2gRJHGI","k":"video","by":"Fstoppers","d":"14 min"},{"t":"Photoshop user guide","u":"https://helpx.adobe.com/photoshop/desktop.html","k":"guide","by":"Adobe Help"},{"t":"Selection tools overview","u":"https://helpx.adobe.com/photoshop/desktop/make-selections/get-started-selections/selection-tools-overview.html","k":"guide","by":"Adobe Help"},{"t":"Photoshop keyboard shortcuts","u":"https://helpx.adobe.com/photoshop/desktop/get-started/settings-and-preferences/view-keyboard-shortcuts.html","k":"guide","by":"Adobe Help"},{"t":"The Bezier Game — pen practice","u":"https://bezier.method.ac/","k":"practice","by":"Method of Action"},{"t":"Photoshop 1-hour beginner guide (Tamil)","u":"https://www.youtube.com/watch?v=BEUxMOZiBPY","k":"tamil","by":"Valavan Talks","d":"1 h"},{"t":"Photoshop beginner classes (Tamil)","u":"https://www.youtube.com/playlist?list=PLOsXS5vCdWgr5jRlUhYrisVq7R6ld_-RG","k":"tamil","by":"Adobe Tamizha","d":"Playlist"},{"t":"Photoshop full course (Tamil)","u":"https://www.youtube.com/watch?v=FCLLZF-v4Hc","k":"tamil","by":"BTree Systems","d":"4 h 34"}]},{"id":"ps-retouch","group":"ps","icon":"🩹","color":"#0EA5A4","title":"Photoshop Retouching","ta":"புகைப்படங்களை சுத்தம் செய்து அழகுபடுத்துதல்","session":"Session 4","summary":"Clean up spots, remove objects and retouch skin naturally.","points":["**Spot Healing** = quick blemishes · **Healing Brush** = Alt-click a source · **Patch** = bigger areas · **Clone Stamp** = exact copy.","**Content-Aware Fill** removes objects using the surrounding pixels.","**Generative Fill** (AI): select an area, type a prompt, then check the result carefully.","Retouch on a **new empty layer** with “Sample: Current & Below”.","Skin: **keep the texture**. Frequency separation splits colour from texture."],"tip":"Natural beats perfect — if people can tell it was retouched, it is too much.","links":[{"t":"Skin retouching tips & tricks","u":"https://www.youtube.com/playlist?list=PLLlSBGLVsEPILJdt-HZRnAxpi5VdbHByz","k":"playlist","by":"PiXimperfect"},{"t":"High-end skin softening in 1 minute","u":"https://www.youtube.com/watch?v=89AowdLeZUA","k":"video","by":"PiXimperfect","d":"8 min"},{"t":"Generative Fill — 20 epic uses","u":"https://www.youtube.com/watch?v=NvUZIm083P8","k":"video","by":"PiXimperfect","d":"16 min"},{"t":"Frequency separation retouching","u":"https://www.youtube.com/watch?v=ldhG9fmgC7o","k":"video","by":"PHLEARN","d":"14 min"},{"t":"Modern frequency separation (easier)","u":"https://www.youtube.com/watch?v=bMkoCQA0o4o","k":"video","by":"PiXimperfect","d":"13 min"},{"t":"Spot Healing Brush & Patch tool","u":"https://www.youtube.com/watch?v=sAvn1vo4xDY","k":"video","by":"Adobe Photoshop","d":"5 min"},{"t":"Retouch with Clone Stamp","u":"https://helpx.adobe.com/photoshop/desktop/repair-retouch/heal-clone/retouch-images-with-the-clone-stamp-tool.html","k":"guide","by":"Adobe Help"},{"t":"Remove objects with Content-Aware Fill","u":"https://helpx.adobe.com/photoshop/desktop/repair-retouch/remove-objects-fill-space/remove-objects-with-content-aware-fill.html","k":"guide","by":"Adobe Help"},{"t":"Use Generative Fill","u":"https://helpx.adobe.com/photoshop/desktop/create-open-import-images/create-images/edit-images-with-generative-fill.html","k":"guide","by":"Adobe Help"}]},{"id":"ps-composite","group":"ps","icon":"🌌","color":"#4F46E5","title":"Photoshop Compositing","ta":"பல படங்களை இணைத்து ஒரு காட்சி உருவாக்குதல்","session":"Session 5","summary":"Masks, blend modes and colour matching for posters and photo manipulation.","points":["**Layer mask**: white reveals, black hides — never use the eraser.","**Blend modes**: Multiply darkens (drops white) · Screen lightens (drops black) · Overlay / Soft Light add contrast.","Match **light direction, colour and perspective** across every image.","**Clipping mask** (Alt-click between layers) applies an adjustment to one layer only.","Finish with a **global colour grade** (Curves / Color Lookup) to unify the scene."],"tip":"Add a shadow under every placed object — it is what makes it sit in the scene.","links":[{"t":"Layer mask — Lesson 4","u":"https://www.youtube.com/watch?v=aNpO6G72O3w","k":"video","by":"PiXimperfect","d":"29 min"},{"t":"Blending modes — Lesson 5","u":"https://www.youtube.com/watch?v=doI1eH_nCxs","k":"video","by":"PiXimperfect","d":"27 min"},{"t":"The science of all 27 blend modes","u":"https://www.youtube.com/watch?v=i1D9ijh3_-I","k":"video","by":"PiXimperfect","d":"42 min"},{"t":"Compositing 101 — techniques","u":"https://www.youtube.com/playlist?list=PLLlSBGLVsEPKb5JxfOJKKVTxFELozl8Og","k":"playlist","by":"PiXimperfect"},{"t":"Fundamentals of compositing","u":"https://www.youtube.com/watch?v=p1nkKOWKzYc","k":"video","by":"Adobe Photoshop","d":"9 min"},{"t":"13 photo manipulation tips","u":"https://www.youtube.com/watch?v=uSUpLsZTrdM","k":"video","by":"Dansky","d":"11 min"},{"t":"Hollywood-level fantasy movie poster","u":"https://www.youtube.com/watch?v=0wxLZbnHgAY","k":"video","by":"Benny Productions","d":"11 min"},{"t":"Benny Productions — poster tutorials","u":"https://www.youtube.com/@BennyProductions/videos","k":"playlist","by":"Benny Productions"},{"t":"Blending mode descriptions","u":"https://helpx.adobe.com/photoshop/desktop/repair-retouch/adjust-light-tone/blending-mode-descriptions.html","k":"guide","by":"Adobe Help"},{"t":"Creative poster designs (Tamil)","u":"https://www.youtube.com/playlist?list=PLOsXS5vCdWgqRE3wzlgWHCcDqt96lw2y9","k":"tamil","by":"Adobe Tamizha","d":"Playlist"},{"t":"Adobe Photoshop Classroom in a Book","u":"https://openlibrary.org/search?q=Adobe+Photoshop+Classroom+in+a+Book+Adobe+Press","k":"book","by":"Adobe Press"}]},{"id":"ai-basics","group":"ai","icon":"✒️","color":"#F28C00","title":"Illustrator Basics","ta":"வெக்டர் — எவ்வளவு பெரிதாக்கினாலும் தெளிவு","session":"Session 6","summary":"Vector paths, the Pen tool and artboards — scalable artwork for logos and print.","points":["**Vector** = maths paths, sharp at any size. **Raster** = pixels, blurs when enlarged.","Use vector for **logos, icons, illustrations and print**; raster for photos.","**Pen tool**: click = corner, click-drag = curve, Alt = break the handle.","The **Curvature tool** is the easy way to draw smooth curves.","**Artboards** = pages. Use CMYK documents for print.","Shortcuts: V select · A direct select · P pen · Ctrl+G group · Ctrl+Shift+O outline text."],"tip":"Fewer anchor points = smoother curves. Place points at the extremes of a curve.","links":[{"t":"Complete beginners guide to Illustrator — free course","u":"https://www.youtube.com/watch?v=IBouhf4seWQ","k":"video","by":"Gareth David Studio","d":""},{"t":"Illustrator for beginners in 10 minutes","u":"https://www.youtube.com/watch?v=3NBKRywEbNs","k":"video","by":"Andy Tells Things","d":"10 min"},{"t":"How to use the Pen tool","u":"https://www.youtube.com/watch?v=Rk-JGsriJ4o","k":"video","by":"Andy Tells Things","d":"15 min"},{"t":"Vector vs raster graphics","u":"https://www.youtube.com/watch?v=p2thSkOa_Xg","k":"video","by":"Buddy Media","d":"3 min"},{"t":"Draw a vector logo with shapes","u":"https://www.youtube.com/watch?v=xE8-LyEJQd8","k":"video","by":"Dansky","d":""},{"t":"Golden ratio in graphic design","u":"https://www.youtube.com/watch?v=MxiqsEm159U","k":"video","by":"Will Paterson","d":"11 min"},{"t":"Illustrator shortcuts like a pro","u":"https://www.youtube.com/watch?v=2YIW0HzM-PA","k":"video","by":"Andy Tells Things","d":"12 min"},{"t":"Illustrator user guide","u":"https://helpx.adobe.com/illustrator/desktop.html","k":"guide","by":"Adobe Help"},{"t":"Draw with the Pen tool","u":"https://helpx.adobe.com/illustrator/desktop/draw-shapes-and-paths/draw-shapes/draw-line-segments-with-the-pen-tool.html","k":"guide","by":"Adobe Help"},{"t":"Illustrator keyboard shortcuts","u":"https://helpx.adobe.com/illustrator/desktop/get-started/preferences-and-settings/default-keyboard-shortcuts-for-illustrator.html","k":"guide","by":"Adobe Help"},{"t":"The Bezier Game","u":"https://bezier.method.ac/","k":"practice","by":"Method of Action"},{"t":"Shape Type — letterform game","u":"https://shape.method.ac/","k":"practice","by":"Method of Action"},{"t":"Introduction to Illustrator — Class 1 (Tamil)","u":"https://www.youtube.com/watch?v=eP8tnHAjynA","k":"tamil","by":"Next Generation Tamil","d":"10 min"},{"t":"Illustrator tutorials (Tamil)","u":"https://www.youtube.com/playlist?list=PLOsXS5vCdWgpp9AFioS_4bCv5sPyUej63","k":"tamil","by":"Adobe Tamizha","d":"Playlist"},{"t":"Illustrator full course (Tamil)","u":"https://www.youtube.com/watch?v=vp85vmEE99s","k":"tamil","by":"BTree Systems","d":"6 h 37"}]},{"id":"ai-shapes","group":"ai","icon":"🧩","color":"#EAB308","title":"Pathfinder, Shapes & Type","ta":"வடிவங்களை இணைத்து லோகோ உருவாக்குதல்","session":"Session 7","summary":"Combine simple shapes into logos; align perfectly; set type on a path.","points":["**Pathfinder**: Unite, Minus Front, Intersect, Exclude, Divide.","**Shape Builder** (Shift+M): drag to merge, Alt-drag to delete — fastest for logos.","**Align panel**: align to selection, key object or artboard; distribute spacing evenly.","**Type on a Path**: draw a circle and use the Type on a Path tool — great for badges.","**Create Outlines** (Ctrl+Shift+O) before sending a logo so fonts never change."],"tip":"Build logos from circles and grids — it gives them balance people feel but cannot explain.","links":[{"t":"10 famous logos made only with circles","u":"https://www.youtube.com/watch?v=afKvcG1ezh4","k":"video","by":"Yes I'm a Designer","d":"21 min"},{"t":"Pathfinder vs Shape Builder","u":"https://www.youtube.com/watch?v=cyIfmvjr9DU","k":"video","by":"Dansky","d":"7 min"},{"t":"Retro badge logo in Illustrator","u":"https://www.youtube.com/watch?v=jrYv31kh-7o","k":"video","by":"Spoon Graphics","d":"8 min"},{"t":"Align & distribute objects","u":"https://www.youtube.com/watch?v=qRWV-ZbCFbs","k":"video","by":"Pixel & Bracket","d":"9 min"},{"t":"Envelope distort on text — correctly","u":"https://www.youtube.com/watch?v=tyRbO7cYeIU","k":"video","by":"PANTER","d":"5 min"},{"t":"Create type on a path","u":"https://helpx.adobe.com/illustrator/desktop/design-with-text/edit-format-text/create-type-on-a-path.html","k":"guide","by":"Adobe Help"},{"t":"Alignment panel — beginner class 5 (Tamil)","u":"https://www.youtube.com/watch?v=f0jARJtzPIc","k":"tamil","by":"Adobe Tamizha","d":"11 min"},{"t":"Grid Systems in Graphic Design","u":"https://openlibrary.org/search?q=Grid+Systems+in+Graphic+Design+Josef+M%C3%BCller-Brockmann","k":"book","by":"Josef Müller-Brockmann"}]},{"id":"ai-effects","group":"ai","icon":"🌈","color":"#EC4899","title":"Illustrator Effects, 3D & Patterns","ta":"கிரேடியன்ட், 3D, பேட்டர்ன்","session":"Session 8","summary":"Gradients, mesh, 3D and seamless patterns for packaging and illustration.","points":["**Gradients**: linear, radial and freeform — save them as swatches.","**Gradient Mesh** paints smooth shading for realistic vector art.","**3D & Materials**: Extrude, Revolve, Inflate — then adjust the lighting.","**Pattern**: Object › Pattern › Make → a seamless repeat swatch (great for packaging).","**Envelope Distort / Warp** bends text and shapes.","**Image Trace** turns sketches into vectors — always clean up afterwards."],"tip":"Make your brand pattern from pieces of the logo — instant consistency.","links":[{"t":"Freeform gradients","u":"https://www.youtube.com/watch?v=mvKOgSPkjn8","k":"video","by":"Dansky","d":"4 min"},{"t":"Gradient Mesh tool","u":"https://www.youtube.com/watch?v=jNH7g0jAaKw","k":"video","by":"Erin Gipford","d":"11 min"},{"t":"Inflate anything with 3D","u":"https://www.youtube.com/watch?v=zU704zQoO3o","k":"video","by":"Caleb Tsai","d":"3 min"},{"t":"3D logo design — tips & things to avoid","u":"https://www.youtube.com/watch?v=1dLyXIyr_Nw","k":"video","by":"Dansky","d":"5 min"},{"t":"Create a seamless pattern","u":"https://www.youtube.com/watch?v=23WYupvKZo0","k":"video","by":"Spoon Graphics","d":"5 min"},{"t":"Geometric triangle pattern","u":"https://www.youtube.com/watch?v=rc29jjHYgAI","k":"video","by":"Spoon Graphics","d":"6 min"},{"t":"Create 3D objects","u":"https://helpx.adobe.com/illustrator/desktop/special-effects-styles/create-3d-graphics/create-3d-objects.html","k":"guide","by":"Adobe Help"},{"t":"Image Trace options","u":"https://helpx.adobe.com/illustrator/desktop/manage-objects/traces-mockups-symbols/image-trace-panel-options.html","k":"guide","by":"Adobe Help"},{"t":"Adobe Illustrator Classroom in a Book","u":"https://openlibrary.org/search?q=Adobe+Illustrator+Classroom+in+a+Book+Adobe+Press","k":"book","by":"Adobe Press"}]},{"id":"logo","group":"brand","icon":"💡","color":"#F59E0B","title":"Logo Design Process","ta":"யோசனையில் இருந்து லோகோ வரை","session":"Session 9","summary":"From client brief to final logo — research, sketch, digitise, present.","points":["Process: **Brief → Research → Keywords & mind map → Mood board → Sketch → Digitise → Refine → Present**.","7 types: wordmark, lettermark, pictorial, abstract, mascot, combination, emblem.","A good logo is **simple, memorable, timeless, versatile, appropriate**.","Test it in **black & white** and at **tiny sizes** (16 px) first.","Sketch **20+ ideas** on paper before touching the computer."],"tip":"Your first idea is rarely your best — keep sketching after you “like” one.","links":[{"t":"From sketch to logo — full real process","u":"https://www.youtube.com/watch?v=zipw9sx9Hy4","k":"video","by":"Will Paterson","d":""},{"t":"How to sketch logo ideas professionally","u":"https://www.youtube.com/watch?v=ikrVDEhblg8","k":"video","by":"Will Paterson","d":""},{"t":"How to mood board for logo design","u":"https://www.youtube.com/watch?v=KfV5iR2Bd4Q","k":"video","by":"Will Paterson","d":"11 min"},{"t":"The 7 types of logos","u":"https://www.youtube.com/watch?v=mKNAWeKIMfo","k":"video","by":"99designs","d":"4 min"},{"t":"The full guide to logo design rules","u":"https://www.youtube.com/watch?v=g2bSztQ_Q7g","k":"video","by":"Satori Graphics","d":"20 min"},{"t":"The logo design process explained","u":"https://www.youtube.com/playlist?list=PL-c9Rq56P4KmHHbZDGBeXoxecmilDNAYW","k":"playlist","by":"Satori Graphics"},{"t":"What is branding? 3-minute crash course","u":"https://www.youtube.com/watch?v=_cj6TJfLYVI","k":"video","by":"The Futur","d":"3 min"},{"t":"Brand strategy for designers","u":"https://www.youtube.com/watch?v=tgDjT6G5VZo","k":"video","by":"The Futur","d":"31 min"},{"t":"Logo design in Illustrator (Tamil)","u":"https://www.youtube.com/watch?v=nD2ZcFr1P0Q","k":"tamil","by":"Adobe Tamizha","d":"8 min"},{"t":"Logo Design Love","u":"https://openlibrary.org/search?q=Logo+Design+Love+David+Airey","k":"book","by":"David Airey"},{"t":"Logo Modernism","u":"https://openlibrary.org/search?q=Logo+Modernism+Jens+M%C3%BCller","k":"book","by":"Jens Müller"}]},{"id":"brand","group":"brand","icon":"🏷️","color":"#B45309","title":"Brand Identity & Mockups","ta":"முழு பிராண்ட் அடையாளம் — லோகோவுக்கு அப்பால்","session":"Session 10","summary":"Turn a logo into a complete, consistent brand system.","points":["Brand identity = **logo + colours + typography + patterns + imagery + voice**.","A **brand guide** (one-sheet or book) keeps every design consistent.","Stationery: business card **90×55 mm**, letterhead A4 — add **3 mm bleed**.","**Mockups** (PSD smart objects) show clients the design in real life.","Present a story: **problem → idea → logo → system → mockups**."],"tip":"A brand is consistency — same colours, fonts and tone on every single touchpoint.","links":[{"t":"How to design a brand identity — full process","u":"https://www.youtube.com/watch?v=N6fRAAX9ums","k":"video","by":"Abi Connick","d":"10 min"},{"t":"How to present your logos to clients","u":"https://www.youtube.com/watch?v=Mp-RRrjlDHs","k":"video","by":"Abi Connick","d":"6 min"},{"t":"Brand guideline fundamentals","u":"https://www.youtube.com/watch?v=DJg4Pl_61B4","k":"video","by":"Jack Watson","d":"12 min"},{"t":"Build brand guidelines in Illustrator","u":"https://www.youtube.com/watch?v=_BvVZSA4DJc","k":"video","by":"Jack Watson","d":"20 min"},{"t":"Photoshop mockups in 3 minutes","u":"https://www.youtube.com/watch?v=Ir8J6hbYUrM","k":"video","by":"Dansky","d":"3 min"},{"t":"Business card setup: bleed, trim & safe zone","u":"https://www.youtube.com/watch?v=NNUQN6r17i0","k":"video","by":"Quick Fix Up","d":"4 min"},{"t":"Letterhead design tips","u":"https://www.youtube.com/watch?v=zi5OzEUXMEU","k":"video","by":"Satori Graphics","d":"8 min"},{"t":"Mockup World — free mockups","u":"https://www.mockupworld.co/","k":"tool","by":""},{"t":"Unblast — free mockups","u":"https://unblast.com/","k":"tool","by":""},{"t":"Designing Brand Identity","u":"https://openlibrary.org/search?q=Designing+Brand+Identity+Alina+Wheeler","k":"book","by":"Alina Wheeler"}]},{"id":"photo","group":"media","icon":"📷","color":"#0F766E","title":"Photography & Composition Rules","ta":"கேமரா அடிப்படை மற்றும் கம்போசிஷன் விதிகள்","session":"Session 11","summary":"Exposure, composition and light — shoot your own design assets.","points":["**Aperture**: f/1.8 = blurry background, f/11 = everything sharp.","**Shutter speed**: 1/1000 freezes action, 1/30 shows motion blur.","**ISO**: higher = brighter but grainier — keep it low when you can.","**Rule of thirds**: put the subject on the grid lines (turn on the phone grid).","Also use **leading lines, framing, symmetry, negative space** and new angles.","**Soft window light** + clean background = great product and portrait photos."],"tip":"Move your feet before you zoom — the best angle is rarely eye level.","links":[{"t":"Camera basics","u":"https://www.youtube.com/watch?v=ixRKeQMa7Nc","k":"video","by":"Peter McKinnon","d":""},{"t":"ISO, shutter speed & aperture explained","u":"https://www.youtube.com/watch?v=Edvpu_939l4","k":"video","by":"B&H Photo","d":"4 min"},{"t":"Understand exposure in 12 minutes","u":"https://www.youtube.com/watch?v=r33iwr0nrjU","k":"video","by":"Never fStop","d":"13 min"},{"t":"9 photo composition tips (Steve McCurry)","u":"https://www.youtube.com/watch?v=7ZVyNjKSr0M","k":"video","by":"COOPH","d":"3 min"},{"t":"42 composition techniques in 8 minutes","u":"https://www.youtube.com/watch?v=HBWYieo5RmU","k":"video","by":"Liam S. Photography","d":"9 min"},{"t":"7 easy portrait lighting setups","u":"https://www.youtube.com/watch?v=_DvYegArI-c","k":"video","by":"Mango Street","d":"2 min"},{"t":"13 smartphone photography tips","u":"https://www.youtube.com/watch?v=_ZYGsx1i5L8","k":"video","by":"Jamie Windsor","d":"18 min"},{"t":"Product photography at home with a phone","u":"https://www.youtube.com/watch?v=ZFqvFP4GsvI","k":"video","by":"Learn With Shopify","d":"10 min"},{"t":"Canon exposure simulator","u":"https://www.canonoutsideofauto.ca/play/","k":"practice","by":"Canon"},{"t":"Photography basics in 19 minutes (Tamil)","u":"https://www.youtube.com/watch?v=RMV0sVz_2GQ","k":"tamil","by":"Learn Photography in Tamil","d":"18 min"},{"t":"Rule of thirds (Tamil)","u":"https://www.youtube.com/watch?v=2WgfMVTQ3bw","k":"tamil","by":"V2K Photography","d":"7 min"},{"t":"Photography for beginners (Tamil)","u":"https://www.youtube.com/playlist?list=PLUNwtQPvXhvUlfNKR17Cj6kg1IKU4dUne","k":"tamil","by":"V2K Photography","d":"Playlist"},{"t":"Shoot in manual mode (Tamil)","u":"https://www.youtube.com/watch?v=9gek_fnHQhg","k":"tamil","by":"Andrew Issac","d":"12 min"},{"t":"Understanding Exposure","u":"https://openlibrary.org/search?q=Understanding+Exposure+Bryan+Peterson","k":"book","by":"Bryan Peterson"}]},{"id":"indesign","group":"media","icon":"📰","color":"#BE123C","title":"InDesign & Multi-page Layout","ta":"புத்தகம், பிரசுரம், மேகசின் லேஅவுட்","session":"Session 12","summary":"Brochures, magazines and books with parent pages, styles and grids.","points":["InDesign is for **multi-page** documents: brochures, magazines, books, reports.","**Parent (master) pages** hold repeating items: page numbers, headers, grids.","**Paragraph & Character Styles**: change one style and the whole document updates.","Set a **grid** (margins, columns, gutters) and align everything to it.","Place images (Ctrl+D) — they stay **linked**, not pasted.","Run **Preflight**, then export a print PDF with bleed and crop marks."],"tip":"Never format text by hand in InDesign — always use styles.","links":[{"t":"How to use master pages","u":"https://www.youtube.com/watch?v=_87fd_FM5wY","k":"video","by":"Terry White","d":""},{"t":"Master text formatting with style sheets","u":"https://www.youtube.com/watch?v=gm9iH0o-Zsc","k":"video","by":"Terry White","d":""},{"t":"What is InDesign?","u":"https://www.youtube.com/watch?v=kNCaJkJuyBI","k":"video","by":"Gareth David Studio","d":"4 min"},{"t":"InDesign for beginners — Ep 1/13","u":"https://www.youtube.com/watch?v=qTli6F69zdY","k":"video","by":"Gareth David Studio","d":"8 min"},{"t":"Learn InDesign in 11 minutes","u":"https://www.youtube.com/watch?v=wF_fu1wcT0Y","k":"video","by":"LYH Studio","d":"11 min"},{"t":"Tri-fold brochure step by step","u":"https://www.youtube.com/watch?v=Dge6p4tJvPA","k":"video","by":"LYH Studio","d":"16 min"},{"t":"Design a magazine for print","u":"https://www.youtube.com/watch?v=oY3i_l_9rcU","k":"video","by":"Digital Design Made Easy","d":"13 min"},{"t":"InDesign user guide","u":"https://helpx.adobe.com/indesign/desktop.html","k":"guide","by":"Adobe Help"},{"t":"Parent pages","u":"https://helpx.adobe.com/indesign/desktop/create-and-organize-pages/create-and-manage-parent-pages/about-parent-pages.html","k":"guide","by":"Adobe Help"},{"t":"Create and edit text styles","u":"https://helpx.adobe.com/indesign/desktop/format-and-style-text/text-styles/create-and-edit-text-styles.html","k":"guide","by":"Adobe Help"},{"t":"Preflight panel","u":"https://helpx.adobe.com/indesign/desktop/print/preflight/configure-and-use-the-preflight-panel.html","k":"guide","by":"Adobe Help"},{"t":"InDesign for beginners — Class 1 (Tamil)","u":"https://www.youtube.com/watch?v=ap0DWA6j67E","k":"tamil","by":"Varaikalai","d":"11 min"},{"t":"Create master pages (Tamil)","u":"https://www.youtube.com/watch?v=LBMs9pnPJdE","k":"tamil","by":"at media tamil","d":"12 min"},{"t":"Making and Breaking the Grid","u":"https://openlibrary.org/search?q=Making+and+Breaking+the+Grid+Timothy+Samara","k":"book","by":"Timothy Samara"}]},{"id":"video","group":"media","icon":"🎬","color":"#DC2626","title":"Video for Social Media","ta":"ரீல்ஸ் மற்றும் விளம்பர வீடியோ","session":"Session 13","summary":"Short promo reels in CapCut and Premiere Pro that match the brand.","points":["Vertical **9:16 (1080×1920)** for Reels / TikTok / Shorts; promos **15–30 s**.","Hook in the **first 2 seconds**; one message per video; end with a call to action.","**Cut on the beat** and vary shot length to control pacing.","Add **captions** — most people watch without sound.","Use brand colours, fonts and logo in every video (make a template).","Export **MP4 (H.264), 30 fps**."],"tip":"Plan the video in 5 boxes on paper (hook → problem → product → proof → CTA) before editing.","links":[{"t":"Premiere Pro beginner intro guide","u":"https://www.youtube.com/watch?v=V5sENw2C97s","k":"video","by":"Justin Odisho","d":""},{"t":"Social media video edit — start to finish","u":"https://www.youtube.com/watch?v=Maq0GAnJqmI","k":"video","by":"Premiere Gal","d":"17 min"},{"t":"Editing vertical videos in Premiere","u":"https://www.youtube.com/watch?v=5X45BtFkRNc","k":"video","by":"Premiere Gal","d":"17 min"},{"t":"CapCut tutorial for beginners","u":"https://www.youtube.com/watch?v=j5_471mO14c","k":"video","by":"Metics Media","d":"14 min"},{"t":"Learn CapCut in 10 minutes (PC & Mac)","u":"https://www.youtube.com/watch?v=ImKkcOE3y70","k":"video","by":"Gavin Herman","d":"10 min"},{"t":"Editing hacks to improve pacing","u":"https://www.youtube.com/watch?v=fH_6iL2EmHM","k":"video","by":"Digital Spaghetti","d":"4 min"},{"t":"CapCut official channel","u":"https://www.youtube.com/@CapCutOfficial/videos","k":"playlist","by":"CapCut"},{"t":"CapCut tutorial for beginners","u":"https://www.capcut.com/resource/capcut-tutorial-for-beginners","k":"guide","by":"CapCut"},{"t":"Premiere Pro user guide","u":"https://helpx.adobe.com/premiere/desktop.html","k":"guide","by":"Adobe Help"},{"t":"Mastering CapCut — basic to advanced (Tamil)","u":"https://www.youtube.com/watch?v=BSTuxpc9FU0","k":"tamil","by":"Prakash","d":"1 h 13"},{"t":"Premiere Pro in 30 minutes (Tamil)","u":"https://www.youtube.com/watch?v=mkhuTXGbC3I","k":"tamil","by":"Vignesh Ravi","d":"34 min"}]},{"id":"career","group":"career","icon":"💼","color":"#334155","title":"Portfolio & Freelance Career","ta":"போர்ட்ஃபோலியோ, கிளையன்ட், வருமானம்","session":"Session 14","summary":"Show your work, find clients, price fairly and get paid.","points":["Portfolio: **4–8 strong projects** beat 30 average ones.","Each project = a **case study**: brief, problem, process (sketches), final, mockups.","Platforms: **Behance** (portfolio), Dribbble, **Fiverr & Upwork** (gigs), LinkedIn.","Price by **value and scope**, not only hours. Take an advance (e.g. 50%).","Agree the number of **revisions in writing** and send a clear invoice.","Deliver organised files: AI / PDF / SVG, transparent PNG, JPG and colour codes."],"tip":"Post your process, not just the final logo — clients hire people they can follow.","links":[{"t":"Graphic design portfolio review","u":"https://www.youtube.com/watch?v=13jsuMkJxMY","k":"video","by":"The Futur","d":""},{"t":"Make a case study that gets client work","u":"https://www.youtube.com/watch?v=31Uc5TA8ntA","k":"video","by":"The Futur","d":"12 min"},{"t":"Pricing design work — the guide","u":"https://www.youtube.com/watch?v=RKXZ7t_RiOE","k":"video","by":"The Futur","d":"37 min"},{"t":"Client onboarding — complete walkthrough","u":"https://www.youtube.com/watch?v=IfaPrQxPf-I","k":"video","by":"Flux Academy","d":"31 min"},{"t":"Make money on Fiverr as a graphic designer","u":"https://www.youtube.com/watch?v=D3K_DSU3Jas","k":"video","by":"Nick Newsome","d":"13 min"},{"t":"Design contracts & invoices (+template)","u":"https://www.youtube.com/watch?v=G2D5BPGnNjE","k":"video","by":"Jesse Nyberg","d":"18 min"},{"t":"The Futur — playlists","u":"https://www.youtube.com/@thefutur/playlists","k":"playlist","by":"The Futur"},{"t":"Behance — post your portfolio","u":"https://www.behance.net/","k":"tool","by":"Adobe"},{"t":"Adobe Portfolio","u":"https://portfolio.adobe.com/","k":"tool","by":"Adobe"},{"t":"Fiverr","u":"https://www.fiverr.com/","k":"tool","by":""},{"t":"Upwork","u":"https://www.upwork.com/","k":"tool","by":""},{"t":"Fiverr tutorial (Tamil)","u":"https://www.youtube.com/watch?v=7Tcr3sj1-K0","k":"tamil","by":"Whiteboard Nation","d":"23 min"},{"t":"How to make money on Fiverr (Tamil)","u":"https://www.youtube.com/watch?v=Uv2cCPfI9gw","k":"tamil","by":"Karthik Murugavel","d":"54 min"},{"t":"Show Your Work!","u":"https://openlibrary.org/search?q=Show+Your+Work%21+Austin+Kleon","k":"book","by":"Austin Kleon"},{"t":"Graphic Artists Guild Handbook: Pricing & Ethical Guidelines","u":"https://openlibrary.org/search?q=Graphic+Artists+Guild+Handbook%3A+Pricing+%26+Ethical+Guidelines+Graphic+Artists+Guild","k":"book","by":"Graphic Artists Guild"}]},{"id":"print","group":"career","icon":"🖨️","color":"#0369A1","title":"Print & File Preparation","ta":"பிரிண்ட்டுக்கு கோப்புகளை சரியாக தயார் செய்தல்","session":"Extra","summary":"Avoid costly print mistakes: colour mode, resolution, bleed and file types.","points":["Screen = **RGB**. Print = **CMYK** at **300 PPI** at actual size.","**Bleed** 3 mm beyond the trim; keep text 3–5 mm inside (**safe zone**).","Outline text or embed fonts in the PDF.","Formats: **AI / EPS / SVG / PDF** = vector · **PSD** = layers · **JPG** = photos · **PNG** = transparency.","Sizes: A4 210×297 mm · A5 148×210 · A3 297×420 · card 90×55 mm.","Always print a **test proof** before the full run; ask the printer for their specs."],"tip":"Zoom to 100% and check every image — if it looks soft on screen, it will look worse on paper.","links":[{"t":"RGB vs CMYK — why prints look dull","u":"https://www.youtube.com/watch?v=tGdIZPw-_ZY","k":"video","by":"Photoshop Training Channel","d":"5 min"},{"t":"Trim size, bleed & safe zones","u":"https://www.youtube.com/watch?v=f1IRonXNkGw","k":"video","by":"Jason Ford","d":"3 min"},{"t":"PPI vs DPI vs resolution","u":"https://www.youtube.com/watch?v=73o_UnmAeP0","k":"video","by":"PiXimperfect","d":"15 min"},{"t":"Crop marks & PDF with bleed (Illustrator)","u":"https://www.youtube.com/watch?v=35VJp-iYuJA","k":"video","by":"Ashley N Cameron","d":"1 min"},{"t":"Image file formats explained","u":"https://www.youtube.com/watch?v=WblPwVq9KnU","k":"video","by":"ExplainingComputers","d":"14 min"},{"t":"Print-ready PDF from Canva","u":"https://www.youtube.com/watch?v=5JY9ajMrPrw","k":"video","by":"Crusoe Design Co.","d":"4 min"},{"t":"Colour modes in Photoshop","u":"https://helpx.adobe.com/photoshop/desktop/adjust-color/choose-colors/color-modes-in-photoshop.html","k":"guide","by":"Adobe Help"},{"t":"InDesign Preflight","u":"https://helpx.adobe.com/indesign/desktop/print/preflight/configure-and-use-the-preflight-panel.html","k":"guide","by":"Adobe Help"}]},{"id":"ai-tools","group":"kit","icon":"🤖","color":"#9333EA","title":"AI Tools for Designers","ta":"AI — உதவியாளர், டிசைனர் நீங்களே","session":"Extra","summary":"Use AI to speed up ideas and cleanup — while you stay the designer.","points":["AI is an **assistant**: ideas, backgrounds, cleanup, variations, upscaling.","**Adobe Firefly** is trained on licensed content — safer for commercial work.","Always check **hands, text, logos and small details** in AI images.","Never present AI output as fully your own; follow client and platform rules.","Logos should be **designed by you** — AI images cannot be trademarked easily."],"tip":"Use AI for the boring 50% so you can spend time on the creative 50%.","links":[{"t":"Adobe Firefly","u":"https://firefly.adobe.com/","k":"tool","by":"Adobe"},{"t":"Learn Adobe Firefly in 5 minutes","u":"https://www.youtube.com/watch?v=lt4k9lVnS1Y","k":"video","by":"Adobe Creative Cloud","d":"4 min"},{"t":"Adobe Firefly tutorial (Tamil)","u":"https://www.youtube.com/watch?v=R4OostllLmI","k":"tamil","by":"Endless Knowledge","d":"13 min"},{"t":"Generative Fill — 20 epic uses","u":"https://www.youtube.com/watch?v=NvUZIm083P8","k":"video","by":"PiXimperfect","d":"16 min"},{"t":"Meet Canva Magic Studio","u":"https://www.youtube.com/watch?v=bVCRcNlY1yw","k":"video","by":"Canva","d":"2 min"},{"t":"Remove.bg — remove backgrounds","u":"https://www.remove.bg/","k":"tool","by":""},{"t":"Upscayl — free AI upscaler","u":"https://www.upscayl.org/","k":"tool","by":""},{"t":"Vectorizer.AI — image to vector","u":"https://vectorizer.ai/","k":"tool","by":""},{"t":"Use Generative Fill","u":"https://helpx.adobe.com/photoshop/desktop/create-open-import-images/create-images/edit-images-with-generative-fill.html","k":"guide","by":"Adobe Help"}]},{"id":"free-apps","group":"kit","icon":"💻","color":"#16A34A","title":"Free Software & Practice Games","ta":"இலவச மென்பொருட்கள் & பயிற்சி விளையாட்டுகள்","session":"Extra","summary":"No Adobe at home? Keep practising with free tools — the skills transfer.","points":["**Photopea** (in the browser) works like Photoshop and opens PSD files.","**Affinity** is now free (by Canva): photo + vector + layout in one app.","**Inkscape** = free vector · **GIMP** = free raster · **Krita** = digital painting.","Train your eye daily with the **Method of Action** games: Bezier, Kern, Shape, Color."],"tip":"15 minutes of practice every day beats one long session a week.","links":[{"t":"Photopea — free online editor","u":"https://www.photopea.com/","k":"tool","by":""},{"t":"Photopea tutorial in 13 minutes","u":"https://www.youtube.com/watch?v=a3aPaTNV5g4","k":"video","by":"Skills Factory","d":"13 min"},{"t":"Affinity — now free (announcement)","u":"https://www.canva.com/newsroom/news/all-new-affinity/","k":"guide","by":"Canva"},{"t":"Affinity for absolute beginners","u":"https://www.youtube.com/watch?v=18OOBNhEZ68","k":"video","by":"Will Paterson","d":"16 min"},{"t":"Inkscape — free vector app","u":"https://inkscape.org/","k":"tool","by":""},{"t":"Inkscape tutorial in 13 minutes","u":"https://www.youtube.com/watch?v=rFYQW2DCM2I","k":"video","by":"Skills Factory","d":"14 min"},{"t":"GIMP — free image editor","u":"https://www.gimp.org/","k":"tool","by":""},{"t":"Krita — free painting app","u":"https://krita.org/","k":"tool","by":""},{"t":"The Bezier Game","u":"https://bezier.method.ac/","k":"practice","by":"Method of Action"},{"t":"Kern Type","u":"https://type.method.ac/","k":"practice","by":"Method of Action"},{"t":"Shape Type","u":"https://shape.method.ac/","k":"practice","by":"Method of Action"},{"t":"Color game","u":"https://color.method.ac/","k":"practice","by":"Method of Action"}]},{"id":"assets","group":"kit","icon":"🧰","color":"#0891B2","title":"Free Fonts, Photos, Icons & Mockups","ta":"இலவச வளங்கள் — சரியான லைசென்ஸுடன்","session":"Toolkit","summary":"Bookmark these — and always check the licence before using anything.","points":["Check the **licence**: free for commercial use? Is credit required?","**CC0** = use freely · **CC BY** = credit the author · **NC** = non-commercial only.","**Google Fonts** and **Fontshare** fonts are free for client work.","Keep a **licence.txt** note inside every client project folder."],"tip":"Free download ≠ free to use. When in doubt, choose another asset.","links":[{"t":"Google Fonts","u":"https://fonts.google.com/","k":"tool","by":""},{"t":"Fontshare","u":"https://www.fontshare.com/","k":"tool","by":""},{"t":"Font Squirrel","u":"https://www.fontsquirrel.com/","k":"tool","by":""},{"t":"WhatTheFont","u":"https://www.myfonts.com/pages/whatthefont","k":"tool","by":""},{"t":"Pexels — photos","u":"https://www.pexels.com/","k":"tool","by":""},{"t":"Unsplash — photos","u":"https://unsplash.com/","k":"tool","by":""},{"t":"Pixabay — photos & vectors","u":"https://pixabay.com/","k":"tool","by":""},{"t":"Texturelabs — textures","u":"https://texturelabs.org/","k":"tool","by":""},{"t":"Freepik","u":"https://www.freepik.com/","k":"tool","by":""},{"t":"Vecteezy","u":"https://www.vecteezy.com/","k":"tool","by":""},{"t":"Flaticon — icons","u":"https://www.flaticon.com/","k":"tool","by":""},{"t":"Feather Icons","u":"https://feathericons.com/","k":"tool","by":""},{"t":"unDraw — illustrations","u":"https://undraw.co/","k":"tool","by":""},{"t":"Mockup World","u":"https://www.mockupworld.co/","k":"tool","by":""},{"t":"Unblast","u":"https://unblast.com/","k":"tool","by":""},{"t":"Mr.Mockup","u":"https://mrmockup.com/","k":"tool","by":""},{"t":"Pixeden freebies","u":"https://www.pixeden.com/free-graphics","k":"tool","by":""},{"t":"Creative Commons licences explained","u":"https://creativecommons.org/share-your-work/cclicenses/","k":"guide","by":"Creative Commons"}]},{"id":"inspire","group":"kit","icon":"🌟","color":"#E11D48","title":"Inspiration & Mood Boards","ta":"ஊக்கம் பெற — நகலெடுக்க அல்ல","session":"Toolkit","summary":"Look at great work every day — collect, analyse, then create your own.","points":["Collect references in **Pinterest boards** per project (mood board).","Ask **why** a design works: grid, colour, type, hierarchy?","Inspiration ≠ copying. Mix 3+ references and add your own idea.","Follow designers on **Behance & Dribbble** and save what you like."],"tip":"Keep a “swipe file” folder of designs you love — study it before every project.","links":[{"t":"Behance","u":"https://www.behance.net/","k":"tool","by":"Adobe"},{"t":"Dribbble","u":"https://dribbble.com/","k":"tool","by":""},{"t":"Pinterest","u":"https://www.pinterest.com/","k":"tool","by":""},{"t":"Logo Design Love (blog)","u":"https://www.logodesignlove.com/","k":"guide","by":"David Airey"},{"t":"How I create mood boards","u":"https://www.youtube.com/watch?v=LS3oydx7Kss","k":"video","by":"Anik Jain","d":"18 min"}]},{"id":"books","group":"kit","icon":"📚","color":"#7C2D12","title":"Books & Free Libraries","ta":"வாசிக்க வேண்டிய புத்தகங்கள்","session":"Library","summary":"The classic design books — borrow free online or read previews.","points":["**Open Library**: create a free account to borrow digital books.","**Google Books**: search inside books and read preview pages.","Start with **The Non-Designer’s Design Book**, then Thinking with Type and Logo Design Love.","Read 10 pages a day — one book a month = 12 books a year."],"tip":"Make notes in your own words and add sketches — that is how ideas stay.","links":[{"t":"Open Library (Internet Archive)","u":"https://openlibrary.org/","k":"tool","by":""},{"t":"Google Books","u":"https://books.google.com/","k":"tool","by":""},{"t":"Adobe Help Center — all apps","u":"https://helpx.adobe.com/support.html","k":"guide","by":"Adobe Help"},{"t":"The Non-Designer's Design Book","u":"https://openlibrary.org/search?q=The+Non-Designer%27s+Design+Book+Robin+Williams","k":"book","by":"Robin Williams"},{"t":"Thinking with Type (companion site)","u":"http://thinkingwithtype.com/","k":"book","by":"Ellen Lupton"},{"t":"Practical Typography (free web book)","u":"https://practicaltypography.com/","k":"book","by":"Matthew Butterick"},{"t":"Interaction of Color","u":"https://openlibrary.org/search?q=Interaction+of+Color+Josef+Albers","k":"book","by":"Josef Albers"},{"t":"Grid Systems in Graphic Design","u":"https://openlibrary.org/search?q=Grid+Systems+in+Graphic+Design+Josef+M%C3%BCller-Brockmann","k":"book","by":"Josef Müller-Brockmann"},{"t":"Making and Breaking the Grid","u":"https://openlibrary.org/search?q=Making+and+Breaking+the+Grid+Timothy+Samara","k":"book","by":"Timothy Samara"},{"t":"Logo Design Love","u":"https://openlibrary.org/search?q=Logo+Design+Love+David+Airey","k":"book","by":"David Airey"},{"t":"Designing Brand Identity","u":"https://openlibrary.org/search?q=Designing+Brand+Identity+Alina+Wheeler","k":"book","by":"Alina Wheeler"},{"t":"Understanding Exposure","u":"https://openlibrary.org/search?q=Understanding+Exposure+Bryan+Peterson","k":"book","by":"Bryan Peterson"},{"t":"Show Your Work!","u":"https://openlibrary.org/search?q=Show+Your+Work%21+Austin+Kleon","k":"book","by":"Austin Kleon"}]},{"id":"class","group":"career","icon":"🗂️","color":"#475569","title":"Class Files & Notes","ta":"வகுப்புக் கோப்புகள் — ஆசிரியர் சேர்ப்பார்","session":"Our class","summary":"Slides, briefs, sample answers and notes from our diploma sessions.","points":["Your teacher adds class files here (Google Drive / PDF links).","Save useful files with the ★ button so you can find them fast.","Add your own notes and links in **My Links** — they stay on your phone."],"tip":"Download important files to your phone/Drive — links can change after the course.","links":[]}]}</script>
+<script>
+'use strict';
+/* ---------- state ---------- */
+const LS = {
+  get(k, d) { try { const v = localStorage.getItem('hub.' + k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
+  set(k, v) { try { localStorage.setItem('hub.' + k, JSON.stringify(v)); } catch (e) { toast('Storage is full or blocked'); } },
+  del(k) { try { localStorage.removeItem('hub.' + k); } catch (e) {} }
+};
+let DATA = JSON.parse(document.getElementById('seed').textContent);
+let LIVE = DATA;                  // last published copy
+let EDIT = LS.get('edit', false); // teacher edit mode
+let DRAFT = LS.get('draft', null);
+if (EDIT && DRAFT) DATA = DRAFT;
+let SAVED = LS.get('saved', {});  // url -> link
+let MY = LS.get('my', []);        // student's own links
+let QUERY = '';
+let FILTER = 'all';
+
+const TYPES = {
+  video:    { l: 'Video',     c: '#FF3B30', i: 'play' },
+  tamil:    { l: 'தமிழ்',     c: '#F97316', i: 'play' },
+  playlist: { l: 'Playlist',  c: '#E11D48', i: 'list' },
+  guide:    { l: 'Guide',     c: '#2563EB', i: 'doc' },
+  book:     { l: 'Book',      c: '#A16207', i: 'book' },
+  tool:     { l: 'Website',   c: '#059669', i: 'globe' },
+  practice: { l: 'Practice',  c: '#7C3AED', i: 'target' },
+  file:     { l: 'Class file',c: '#475569', i: 'folder' },
+  note:     { l: 'My link',   c: '#0EA5E9', i: 'link' }
+};
+const IC = {
+  play: '<path d="M8 5.5v13l11-6.5z" fill="currentColor"/>',
+  list: '<path d="M4 6h11M4 12h11M4 18h7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="m16 15 5 3-5 3z" fill="currentColor"/>',
+  doc: '<path d="M6 3h8l5 5v13H6z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M9 13h7M9 17h5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>',
+  book: '<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M4 21V5M8 7h7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>',
+  globe: '<circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18" fill="none" stroke="currentColor" stroke-width="2"/>',
+  target: '<circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="12" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="12" cy="12" r="1.6" fill="currentColor"/>',
+  folder: '<path d="M3 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>',
+  link: '<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>',
+  star: '<path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z" fill="currentColor"/>',
+  pen: '<path d="M4 20h4L19 9l-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>',
+  back: '<path d="M15 5 8 12l7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>',
+  share: '<path d="M12 3v12M7 8l5-5 5 5M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>',
+  chev: '<path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>'
+};
+const svg = (n, s = 20) => `<svg width="${s}" height="${s}" viewBox="0 0 24 24" aria-hidden="true">${IC[n]}</svg>`;
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const md = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
+const safeUrl = u => /^(https?:)?\/\//i.test(u || '') ? u : (u ? 'https://' + String(u).replace(/^[a-z]+:/i, '') : '#');
+const ytId = u => { const m = String(u).match(/(?:youtube\.com\/watch\?v=|youtu\.be\/|youtube\.com\/shorts\/)([\w-]{11})/); return m ? m[1] : null; };
+const host = u => { try { return new URL(safeUrl(u)).hostname.replace(/^www\./, ''); } catch (e) { return ''; } };
+const topicById = id => DATA.topics.find(t => t.id === id);
+const uid = () => Math.random().toString(36).slice(2, 9);
+
+function toast(m, ms = 2600) { const t = $('#toast'); t.textContent = m; t.classList.add('on'); clearTimeout(toast.h); toast.h = setTimeout(() => t.classList.remove('on'), ms); }
+
+/* ---------- theme ---------- */
+function applyTheme() { const t = LS.get('theme', matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); document.documentElement.dataset.theme = t; }
+applyTheme();
+$('#bTheme').onclick = () => { LS.set('theme', document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'); applyTheme(); };
+
+/* ---------- link card ---------- */
+function card(l, opts = {}) {
+  const T = TYPES[l.k] || TYPES.tool, id = ytId(l.u), thumbs = !LS.get('saver', false);
+  const on = !!SAVED[l.u];
+  const vis = id && thumbs
+    ? `<img loading="lazy" decoding="async" onerror="this.remove()" src="https://i.ytimg.com/vi/${id}/mqdefault.jpg" alt=""><span class="play">${svg('play', 18).replace('<svg', '<svg style="color:#fff"')}</span>`
+    : `<span class="big">${svg(T.i, 22)}</span><span class="dom">${esc(host(l.u))}</span>`;
+  const badge = l.k === 'tamil' ? `<span class="badge">தமிழ்</span>` : (l.k === 'playlist' ? `<span class="badge">Playlist</span>` : '');
+  const dur = l.d && id && thumbs ? `<span class="dur">${esc(l.d)}</span>` : '';
+  const sub = [l.by, (!id || !thumbs) && l.d ? l.d : ''].filter(Boolean).join(' · ');
+  return `<a class="lk" href="${esc(safeUrl(l.u))}" target="_blank" rel="noopener" style="--tc:${T.c}" data-u="${esc(l.u)}">
+    <div class="vis">${vis}${badge}${dur}</div>
+    <div class="tx">${opts.topic ? `<span class="tt">${esc(opts.topic)}</span>` : ''}<b>${esc(l.t)}</b><small>${esc(T.l)}${sub ? ' · ' + esc(sub) : ''}</small></div>
+    <button class="star${on ? ' on' : ''}" data-star="${esc(l.u)}" title="Save">${svg('star', 16)}</button>
+    ${opts.edit ? `<button class="ed" data-edit="${opts.edit}" title="Edit">${svg('pen', 15)}</button>` : ''}
+  </a>`;
+}
+
+/* ---------- views ---------- */
+function vHome() {
+  const D = DATA, nLinks = D.topics.reduce((a, t) => a + t.links.length, 0), nTa = D.topics.reduce((a, t) => a + t.links.filter(l => l.k === 'tamil').length, 0);
+  const last = topicById(LS.get('last', ''));
+  const groups = D.groups.map(g => ({ g, ts: D.topics.filter(t => t.group === g.id) })).filter(x => x.ts.length || EDIT);
+  const chips = `<div class="chips"><a class="chip on" href="#/">All<i>${D.topics.length}</i></a>${groups.map(x => `<a class="chip" href="#sec-${x.g.id}" data-jump="sec-${x.g.id}">${esc(x.g.name)}<i>${x.ts.length}</i></a>`).join('')}</div>`;
+  return `
+  <section class="hero">
+    <svg class="sw" viewBox="0 0 200 200"><circle cx="70" cy="80" r="44" fill="#FF5A36"/><rect x="110" y="40" width="70" height="70" rx="16" fill="#FFC53D"/><path d="M40 190 95 120 150 190Z" fill="#7C3AED"/><circle cx="160" cy="150" r="22" fill="#22C3A6"/></svg>
+    <h1>${esc(D.meta.title || 'Design Resource Hub')}</h1>
+    <p>${esc(D.meta.subtitle || '')} · Tutorials, official guides, books & tools — organised by topic. Tap a topic, learn the key ideas, open a tutorial.</p>
+    <div class="ta">தலைப்பைத் தொட்டு, சுருக்கமான அறிவைப் படித்து, உரிய டியூட்டோரியலைத் திறக்கவும்.</div>
+    <div class="stats"><span><b>${D.topics.length}</b> topics</span><span><b>${nLinks}</b> resources</span><span><b>${nTa}</b> Tamil videos</span></div>
+    ${last ? `<a class="resume" href="#/t/${last.id}">↺ Continue: ${esc(last.title)}</a>` : ''}
+  </section>
+  ${chips}
+  ${groups.map(x => `
+  <section class="sec" id="sec-${x.g.id}">
+    <h2>${esc(x.g.name)} <span class="ta">${esc(x.g.ta || '')}</span>${EDIT ? ` <span class="sech"><button class="mini" data-gedit="${x.g.id}">✎ Rename</button></span>` : ''}</h2>
+    <div class="grid">
+      ${x.ts.map(t => `<a class="tile" href="#/t/${t.id}" style="--c:${t.color}">
+        <span class="em">${esc(t.icon)}</span><h3>${esc(t.title)}</h3><span class="ta">${esc(t.ta)}</span>
+        <span class="ft"><b>${esc(t.session || '')}</b><span>${t.links.length} links</span></span></a>`).join('')}
+      ${EDIT ? `<button class="tile add" data-tadd="${x.g.id}">＋ Add topic</button>` : ''}
+    </div>
+  </section>`).join('')}
+  ${EDIT ? `<div class="btns" style="margin-top:18px"><button class="btn gh" id="bAddGroup">＋ Add section</button><button class="btn gh" id="bMeta">✎ Hub title & info</button></div>` : ''}
+  ${footer()}`;
+}
+function footer() {
+  return `<footer>${esc(DATA.meta.subtitle || '')} · Prepared by ${esc(DATA.meta.instructor || '')}<br>Updated ${esc(DATA.meta.updated || '')} · Links open the original creators’ pages · Saved items stay on this device.</footer>`;
+}
+
+function vTopic(id) {
+  const t = topicById(id); if (!t) return `<div class="empty"><b>Topic not found</b><a href="#/">← Back to topics</a></div>`;
+  LS.set('last', id);
+  const kinds = [...new Set(t.links.map(l => l.k))];
+  const order = ['video', 'tamil', 'playlist', 'guide', 'book', 'tool', 'practice', 'file'];
+  kinds.sort((a, b) => order.indexOf(a) - order.indexOf(b));
+  if (FILTER !== 'all' && !kinds.includes(FILTER)) FILTER = 'all';
+  const links = t.links.map((l, i) => ({ l, i })).filter(x => FILTER === 'all' || x.l.k === FILTER);
+  return `
+  <a class="back" href="#/">${svg('back', 18)} All topics</a>
+  <section class="th" style="--c:${t.color}">
+    <span class="em">${esc(t.icon)}</span>
+    <h1>${esc(t.title)}</h1><div class="ta">${esc(t.ta)}</div>
+    <p>${esc(t.summary || '')}</p>
+    <div class="meta">${t.session ? `<span>${esc(t.session)}</span>` : ''}<span>${t.links.length} resources</span><button id="bShare">${svg('share', 14)} Share</button>${EDIT ? `<button data-tedit="${t.id}">${svg('pen', 14)} Edit topic</button>` : ''}</div>
+  </section>
+  ${(t.points && t.points.length) || t.tip ? `
+  <details class="kn" style="--c:${t.color}" ${LS.get('kclosed', false) ? '' : 'open'} id="kn">
+    <summary>💡 Quick knowledge <span class="ta">சுருக்கமான அறிவு</span><span class="chev">${svg('chev', 18)}</span></summary>
+    <ol>${(t.points || []).map(p => `<li><span>${md(p)}</span></li>`).join('')}</ol>
+    ${t.tip ? `<div class="tip"><b>Pro tip</b>${md(t.tip)}</div>` : ''}
+  </details>` : ''}
+  <div class="lh"><h2>Resources</h2></div>
+  ${kinds.length > 1 ? `<div class="chips" style="padding-top:8px">
+    <button class="chip ${FILTER === 'all' ? 'on' : ''}" data-f="all">All<i>${t.links.length}</i></button>
+    ${kinds.map(k => `<button class="chip ${FILTER === k ? 'on' : ''}" data-f="${k}">${esc((TYPES[k] || TYPES.tool).l)}${k === 'video' ? 's' : ''}<i>${t.links.filter(l => l.k === k).length}</i></button>`).join('')}
+  </div>` : ''}
+  <div class="lgrid">
+    ${links.map(x => card(x.l, { edit: EDIT ? `${t.id}:${x.i}` : '' })).join('')}
+    ${EDIT ? `<button class="lk add" data-ladd="${t.id}"><span style="font-size:26px">＋</span>Add link</button>` : ''}
+  </div>
+  ${!t.links.length && !EDIT ? `<div class="empty"><b>No links yet</b>Your teacher will add resources here soon.</div>` : ''}
+  ${footer()}`;
+}
+
+function vTamil() {
+  const rows = DATA.topics.map(t => ({ t, ls: t.links.filter(l => l.k === 'tamil') })).filter(x => x.ls.length);
+  return `<section class="hero" style="background:linear-gradient(135deg,#F97316,#B4230A)"><h1>தமிழ் Tutorials</h1>
+    <p style="opacity:.9">All Tamil-language videos in one place, grouped by topic.</p><div class="ta">தமிழில் உள்ள அனைத்து வீடியோக்களும் ஒரே இடத்தில்.</div></section>
+    ${rows.map(x => `<section class="sec"><h2><a href="#/t/${x.t.id}">${esc(x.t.icon)} ${esc(x.t.title)}</a> <span class="ta">${esc(x.t.ta)}</span></h2>
+    <div class="lgrid">${x.ls.map(l => card(l)).join('')}</div></section>`).join('')}${footer()}`;
+}
+
+function vSaved() {
+  const items = Object.values(SAVED);
+  return `<section class="hero" style="background:linear-gradient(135deg,#FFB400,#C2410C)"><h1>★ Saved</h1>
+    <p style="opacity:.9">Tap ★ on any resource to keep it here. Saved on this phone only.</p><div class="ta">★ அழுத்தி சேமித்தவை இங்கே — உங்கள் போனில் மட்டும்.</div></section>
+    ${items.length ? `<div class="lgrid" style="margin-top:16px">${items.map(l => card(l, { topic: l.topic })).join('')}</div>`
+      : `<div class="empty"><b>Nothing saved yet</b>Open a topic and tap the ★ on a tutorial.</div>`}${footer()}`;
+}
+
+function vMy() {
+  const opts = DATA.topics.map(t => `<option value="${esc(t.title)}">${esc(t.title)}</option>`).join('');
+  return `<section class="hero" style="background:linear-gradient(135deg,#0EA5E9,#4338CA)"><h1>My Links</h1>
+    <p style="opacity:.9">Your personal hub: add any tutorial, Drive file or website you find. Stays on this device — back it up anytime.</p>
+    <div class="ta">நீங்கள் கண்டுபிடிக்கும் லிங்க்குகளை இங்கே சேமித்துக் கொள்ளுங்கள்.</div></section>
+  <div class="panel"><h3>＋ Add a link</h3>
+    <div class="row"><div class="fld"><label>Title</label><input id="myT" placeholder="e.g. Logo grid tutorial"></div>
+    <div class="fld"><label>Link (URL)</label><input id="myU" placeholder="https://…" inputmode="url"></div></div>
+    <div class="row"><div class="fld"><label>Topic (optional)</label><select id="myC"><option value="">— My notes —</option>${opts}</select></div>
+    <div class="fld"><label>Note (optional)</label><input id="myN" placeholder="Why it’s useful"></div></div>
+    <div class="btns"><button class="btn acc" id="myAdd">Save link</button><button class="btn gh" id="myExp">⬇ Backup</button><button class="btn gh" id="myImp">⬆ Restore</button></div>
+  </div>
+  ${MY.length ? `<div class="lgrid" style="margin-top:16px">${MY.map((l, i) => card({ ...l, k: ytId(l.u) ? 'video' : 'note', by: l.n || l.c || '' }, { topic: l.c, edit: 'my:' + i })).join('')}</div>`
+    : `<div class="empty"><b>No personal links yet</b>Add the first one above.</div>`}${footer()}`;
+}
+
+function vSearch(q) {
+  const s = q.toLowerCase().trim(), words = s.split(/\s+/).filter(Boolean);
+  const hit = txt => { const x = String(txt || '').toLowerCase(); return words.every(w => x.includes(w)); };
+  const ts = DATA.topics.filter(t => hit([t.title, t.ta, t.summary, t.session].join(' ')));
+  const ls = []; const ks = [];
+  DATA.topics.forEach(t => {
+    t.links.forEach(l => { if (hit([l.t, l.by, (TYPES[l.k] || {}).l, t.title].join(' '))) ls.push({ l, t }); });
+    (t.points || []).forEach(p => { if (hit(p)) ks.push({ p, t }); });
+  });
+  MY.forEach(l => { if (hit([l.t, l.n, l.c].join(' '))) ls.push({ l: { ...l, k: 'note', by: 'My link' }, t: { title: 'My Links' } }); });
+  const n = ts.length + ls.length + ks.length;
+  return `<div class="sr"><p style="margin-top:16px;color:var(--mute);font-weight:700">${n} results for “${esc(q)}”</p>
+    ${ts.length ? `<h3>Topics</h3><div class="grid">${ts.map(t => `<a class="tile" href="#/t/${t.id}" style="--c:${t.color}"><span class="em">${esc(t.icon)}</span><h3>${esc(t.title)}</h3><span class="ta">${esc(t.ta)}</span><span class="ft"><b>${esc(t.session || '')}</b><span>${t.links.length} links</span></span></a>`).join('')}</div>` : ''}
+    ${ks.length ? `<h3>Knowledge</h3><div class="kres">${ks.slice(0, 12).map(x => `<a href="#/t/${x.t.id}"><small>${esc(x.t.icon)} ${esc(x.t.title)}</small><span>${md(x.p)}</span></a>`).join('')}</div>` : ''}
+    ${ls.length ? `<h3>Resources</h3><div class="lgrid">${ls.slice(0, 80).map(x => card(x.l, { topic: x.t.title })).join('')}</div>` : ''}
+    ${!n ? `<div class="empty"><b>No results</b>Try another word — e.g. “pen tool”, “logo”, “tamil”, “bleed”.</div>` : ''}</div>`;
+}
+
+/* ---------- router ---------- */
+function route() {
+  const h = location.hash.replace(/^#/, '') || '/';
+  if (h.startsWith('sec-')) return;
+  let html, r = 'home';
+  if (QUERY) { html = vSearch(QUERY); r = ''; }
+  else if (h.startsWith('/t/')) { html = vTopic(decodeURIComponent(h.slice(3))); }
+  else if (h === '/tamil') { html = vTamil(); r = 'tamil'; }
+  else if (h === '/saved') { html = vSaved(); r = 'saved'; }
+  else if (h === '/my') { html = vMy(); r = 'my'; }
+  else html = vHome();
+  $('#app').innerHTML = html;
+  document.querySelectorAll('#bn a').forEach(a => a.classList.toggle('on', a.dataset.r === r));
+  const n = Object.keys(SAVED).length, b = $('#nSaved'); b.hidden = !n; b.textContent = n;
+  $('#ebar').classList.toggle('on', EDIT);
+  updateEbar();
+  bindView();
+}
+window.addEventListener('hashchange', () => { if (!location.hash.startsWith('#sec-')) { FILTER = 'all'; QUERY = ''; $('#q').value = ''; route(); window.scrollTo(0, 0); } });
+
+let qT;
+$('#q').addEventListener('input', e => { clearTimeout(qT); qT = setTimeout(() => { QUERY = e.target.value.trim(); route(); }, 160); });
+
+function bindView() {
+  document.querySelectorAll('[data-jump]').forEach(a => a.onclick = e => { e.preventDefault(); document.getElementById(a.dataset.jump)?.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+  document.querySelectorAll('[data-f]').forEach(b => b.onclick = () => { FILTER = b.dataset.f; const y = scrollY; route(); scrollTo(0, y); });
+  const kn = $('#kn'); if (kn) kn.addEventListener('toggle', () => LS.set('kclosed', !kn.open));
+  const sh = $('#bShare'); if (sh) sh.onclick = async () => {
+    const url = location.href, title = document.querySelector('.th h1').textContent;
+    try { if (navigator.share) await navigator.share({ title: title + ' — Design Resource Hub', url }); else { await navigator.clipboard.writeText(url); toast('Link copied — paste it in the group'); } } catch (e) {}
+  };
+  const add = $('#myAdd'); if (add) {
+    add.onclick = () => {
+      const t = $('#myT').value.trim(), u = $('#myU').value.trim();
+      if (!u) return toast('Paste a link first');
+      MY.unshift({ id: uid(), t: t || host(u) || u, u: safeUrl(u), c: $('#myC').value, n: $('#myN').value.trim() });
+      LS.set('my', MY); toast('Saved to My Links'); route();
+    };
+    $('#myExp').onclick = () => download('my-design-links.json', { saved: SAVED, my: MY });
+    $('#myImp').onclick = () => pickFile(j => {
+      if (j.my) MY = mergeBy(MY, j.my, 'u'); if (j.saved) SAVED = { ...j.saved, ...SAVED };
+      LS.set('my', MY); LS.set('saved', SAVED); toast('Restored'); route();
+    });
+  }
+  if (EDIT) bindEdit();
+}
+const mergeBy = (a, b, k) => { const s = new Set(a.map(x => x[k])); return a.concat(b.filter(x => !s.has(x[k]))); };
+
+/* stars (delegated) */
+document.addEventListener('click', e => {
+  const s = e.target.closest('[data-star]'); if (s) {
+    e.preventDefault(); e.stopPropagation();
+    const u = s.dataset.star;
+    if (SAVED[u]) { delete SAVED[u]; toast('Removed from Saved'); }
+    else {
+      let found = null, tp = '';
+      DATA.topics.some(t => t.links.some(l => { if (l.u === u) { found = l; tp = t.title; return true; } }));
+      if (!found) { const m = MY.find(l => l.u === u); if (m) { found = { ...m, k: 'note', by: m.n || '' }; tp = 'My Links'; } }
+      if (found) { SAVED[u] = { t: found.t, u: found.u, k: found.k, by: found.by || '', d: found.d || '', topic: tp }; toast('★ Saved'); }
+    }
+    LS.set('saved', SAVED);
+    s.classList.toggle('on', !!SAVED[u]);
+    const n = Object.keys(SAVED).length, b = $('#nSaved'); b.hidden = !n; b.textContent = n;
+    if ((location.hash || '') === '#/saved') route();
+    return;
+  }
+  const ed = e.target.closest('[data-edit]'); if (ed) {
+    e.preventDefault(); e.stopPropagation();
+    const [a, b] = ed.dataset.edit.split(':');
+    if (a === 'my') editMy(+b); else linkModal(a, +b);
+  }
+}, true);
+
+/* ---------- modal helpers ---------- */
+function modal(html) { $('#md').innerHTML = html; $('#mb').classList.add('on'); const f = $('#md').querySelector('input,textarea,select'); if (f && innerWidth > 700) setTimeout(() => f.focus(), 50); }
+function closeModal() { $('#mb').classList.remove('on'); }
+$('#mb').addEventListener('click', e => { if (e.target.id === 'mb' || e.target.closest('[data-close]')) closeModal(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+const X = `<button class="ib" data-close title="Close">✕</button>`;
+function download(name, obj) {
+  const b = new Blob([JSON.stringify(obj, null, 1)], { type: 'application/json' });
+  const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+}
+function pickFile(cb) { const f = $('#fileIn'); f.value = ''; f.onchange = () => { const r = new FileReader(); r.onload = () => { try { cb(JSON.parse(r.result)); } catch (e) { toast('Not a valid JSON file'); } }; r.readAsText(f.files[0]); }; f.click(); }
+
+function editMy(i) {
+  const l = MY[i];
+  modal(`<h3>Edit my link ${X}</h3><div class="sub">Stored only on this device.</div>
+  <div class="fld"><label>Title</label><input id="eT" value="${esc(l.t)}"></div>
+  <div class="fld"><label>URL</label><input id="eU" value="${esc(l.u)}"></div>
+  <div class="fld"><label>Note</label><input id="eN" value="${esc(l.n || '')}"></div>
+  <div class="btns"><button class="btn acc" id="eSave">Save</button><button class="btn red" id="eDel">Delete</button></div>`);
+  $('#eSave').onclick = () => { Object.assign(l, { t: $('#eT').value.trim() || l.t, u: safeUrl($('#eU').value.trim()), n: $('#eN').value.trim() }); LS.set('my', MY); closeModal(); route(); };
+  $('#eDel').onclick = () => { MY.splice(i, 1); LS.set('my', MY); closeModal(); route(); };
+}
+
+/* ---------- menu ---------- */
+$('#bMenu').onclick = () => {
+  const saver = LS.get('saver', false);
+  modal(`<h3>Menu ${X}</h3><div class="menu">
+    <button id="mTheme">🌓 Light / dark mode<small style="margin-left:auto"></small></button>
+    <button id="mSaver">📶 Data saver: ${saver ? 'ON' : 'OFF'} <small>Hide video thumbnails to save mobile data</small></button>
+    <button id="mInstall">📲 Add to home screen <small>Use it like an app</small></button>
+    <button id="mBackup">💾 Backup my saved & personal links</button>
+    <button id="mTeacher">🔐 Teacher mode <small>Edit links & publish for everyone</small></button>
+    <button id="mAbout">ℹ️ About this hub</button></div>`);
+  $('#mTheme').onclick = () => { LS.set('theme', document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'); applyTheme(); closeModal(); };
+  $('#mSaver').onclick = () => { LS.set('saver', !saver); closeModal(); route(); };
+  $('#mInstall').onclick = async () => {
+    if (window._bip) { window._bip.prompt(); window._bip = null; closeModal(); }
+    else modal(`<h3>Add to home screen ${X}</h3><div class="sub">Android (Chrome): tap ⋮ → <b>Add to Home screen</b>.<br>iPhone (Safari): tap Share → <b>Add to Home Screen</b>.</div>`);
+  };
+  $('#mBackup').onclick = () => { download('my-design-links.json', { saved: SAVED, my: MY }); closeModal(); };
+  $('#mTeacher').onclick = teacherModal;
+  $('#mAbout').onclick = () => modal(`<h3>About ${X}</h3><div class="sub">${esc(DATA.meta.title)} · ${esc(DATA.meta.subtitle)}<br>Prepared by ${esc(DATA.meta.instructor)}.<br><br>All videos, guides and tools belong to their original creators — this hub only links to them.<br>Version ${esc(DATA.meta.version)} · updated ${esc(DATA.meta.updated)}</div>`);
+};
+window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); window._bip = e; });
+
+/* ---------- teacher mode ---------- */
+function ghCfg() {
+  const c = LS.get('gh', {});
+  if (!c.owner && /\.github\.io$/.test(location.hostname)) {
+    c.owner = location.hostname.split('.')[0];
+    const seg = location.pathname.split('/').filter(Boolean)[0];
+    c.repo = seg && !seg.includes('.') ? seg : location.hostname;
+  }
+  return { branch: 'main', path: 'data.json', ...c };
+}
+function teacherModal() {
+  const c = ghCfg();
+  modal(`<h3>🔐 Teacher mode ${X}</h3>
+  <div class="sub">Edits are saved to <b>data.json</b> in your GitHub repository, so every student sees them. Your token is stored only on this device.</div>
+  <div class="row"><div class="fld"><label>GitHub username / owner</label><input id="gO" value="${esc(c.owner || '')}" placeholder="husnih"></div>
+  <div class="fld"><label>Repository name</label><input id="gR" value="${esc(c.repo || '')}" placeholder="design-hub"></div></div>
+  <div class="row"><div class="fld"><label>Branch</label><input id="gB" value="${esc(c.branch)}"></div>
+  <div class="fld"><label>Data file path</label><input id="gP" value="${esc(c.path)}"></div></div>
+  <div class="fld"><label>Personal access token (fine-grained · Contents: Read & write)</label><input id="gT" type="password" value="${esc(c.token || '')}" placeholder="github_pat_…" autocomplete="off"></div>
+  <div class="btns"><button class="btn acc" id="gGo">${EDIT ? 'Save settings' : 'Start editing'}</button><button class="btn gh" id="gTest">Test connection</button>${c.token ? '<button class="btn gh" id="gForget">Forget token</button>' : ''}</div>
+  <p class="note">No GitHub? You can still edit, then use <b>⬇ data.json</b> and upload that file to your host (e.g. Netlify) — see README.</p>`);
+  const save = () => { const n = { owner: $('#gO').value.trim(), repo: $('#gR').value.trim(), branch: $('#gB').value.trim() || 'main', path: $('#gP').value.trim() || 'data.json', token: $('#gT').value.trim() }; LS.set('gh', n); return n; };
+  $('#gGo').onclick = () => { save(); if (!EDIT) { EDIT = true; LS.set('edit', true); DRAFT = DRAFT || JSON.parse(JSON.stringify(LIVE)); DATA = DRAFT; LS.set('draft', DRAFT); toast('Editing mode on — tap ✎ on anything'); } closeModal(); route(); };
+  $('#gTest').onclick = async () => { const n = save(); try { const r = await gh(n, 'GET'); toast(r ? '✅ Connected — data.json found' : 'Connected'); } catch (e) { toast('❌ ' + e.message, 4000); } };
+  const f = $('#gForget'); if (f) f.onclick = () => { const n = save(); delete n.token; LS.set('gh', n); toast('Token removed from this device'); closeModal(); };
+}
+async function gh(c, method, body) {
+  if (!c.owner || !c.repo || !c.token) throw new Error('Fill owner, repository and token first');
+  const url = `https://api.github.com/repos/${encodeURIComponent(c.owner)}/${encodeURIComponent(c.repo)}/contents/${c.path.split('/').map(encodeURIComponent).join('/')}`;
+  const r = await fetch(method === 'GET' ? url + '?ref=' + encodeURIComponent(c.branch) : url, {
+    method, headers: { Authorization: 'Bearer ' + c.token, Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28', ...(body ? { 'Content-Type': 'application/json' } : {}) },
+    body: body ? JSON.stringify(body) : undefined, cache: 'no-store'
+  });
+  if (r.status === 401) throw new Error('Token is wrong or expired');
+  if (r.status === 403) throw new Error('Token has no write permission for this repo');
+  if (r.status === 404) throw new Error('Repository or file not found (check names & token access)');
+  if (r.status === 409) throw new Error('Conflict — someone else saved. Reload and try again');
+  if (!r.ok) throw new Error('GitHub error ' + r.status);
+  return r.json();
+}
+function b64(str) { const bytes = new TextEncoder().encode(str); let bin = ''; for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000)); return btoa(bin); }
+function dirty() { return EDIT && DRAFT && JSON.stringify(DRAFT) !== JSON.stringify(LIVE); }
+function updateEbar() { if (!EDIT) return; $('#ebTxt').textContent = dirty() ? '✏️ Editing · unsaved changes' : '✏️ Editing mode · no changes yet'; }
+function commit() { LS.set('draft', DRAFT); DATA = DRAFT; route(); }
+
+$('#bExit').onclick = () => {
+  if (dirty() && !confirm('Exit editing? Your unpublished changes stay saved on this device as a draft.')) return;
+  EDIT = false; LS.set('edit', false); DATA = LIVE; route();
+};
+$('#bDiscard').onclick = () => { if (!confirm('Discard all unpublished changes?')) return; DRAFT = JSON.parse(JSON.stringify(LIVE)); LS.set('draft', DRAFT); DATA = DRAFT; route(); toast('Changes discarded'); };
+$('#bDl').onclick = () => { const d = JSON.parse(JSON.stringify(DRAFT)); d.meta.updated = new Date().toISOString().slice(0, 10); download('data.json', d); toast('Upload this data.json to your site to update it'); };
+$('#bPublish').onclick = async () => {
+  const c = ghCfg();
+  if (!c.token) { teacherModal(); return toast('Add your GitHub details first'); }
+  const btn = $('#bPublish'); btn.disabled = true; btn.textContent = 'Publishing…';
+  try {
+    const cur = await gh(c, 'GET');
+    const d = JSON.parse(JSON.stringify(DRAFT));
+    d.meta.version = (d.meta.version || 0) + 1; d.meta.updated = new Date().toISOString().slice(0, 10);
+    await gh(c, 'PUT', { message: `Update resource hub (v${d.meta.version})`, content: b64(JSON.stringify(d, null, 1)), sha: cur.sha, branch: c.branch });
+    LIVE = d; DRAFT = JSON.parse(JSON.stringify(d)); DATA = DRAFT; LS.set('draft', DRAFT); LS.set('cache', d);
+    toast('✅ Published! Students will see it within 1–2 minutes.', 4500); route();
+  } catch (e) { toast('❌ ' + e.message, 5000); }
+  btn.disabled = false; btn.textContent = '⬆ Publish to everyone';
+};
+
+function bindEdit() {
+  document.querySelectorAll('[data-ladd]').forEach(b => b.onclick = () => linkModal(b.dataset.ladd, -1));
+  document.querySelectorAll('[data-tedit]').forEach(b => b.onclick = () => topicModal(b.dataset.tedit));
+  document.querySelectorAll('[data-tadd]').forEach(b => b.onclick = () => topicModal(null, b.dataset.tadd));
+  document.querySelectorAll('[data-gedit]').forEach(b => b.onclick = () => groupModal(b.dataset.gedit));
+  const ag = $('#bAddGroup'); if (ag) ag.onclick = () => groupModal(null);
+  const bm = $('#bMeta'); if (bm) bm.onclick = metaModal;
+}
+function linkModal(tid, i) {
+  const t = DRAFT.topics.find(x => x.id === tid), l = i >= 0 ? t.links[i] : { t: '', u: '', k: 'video', by: '', d: '' };
+  modal(`<h3>${i >= 0 ? 'Edit link' : 'Add link'} ${X}</h3><div class="sub">${esc(t.icon)} ${esc(t.title)}</div>
+  <div class="fld"><label>URL (YouTube, Drive, PDF, website…)</label><input id="lU" value="${esc(l.u)}" placeholder="https://" inputmode="url"></div>
+  <div class="fld"><label>Button title</label><input id="lT" value="${esc(l.t)}" placeholder="Short and clear"></div>
+  <div class="row"><div class="fld"><label>Type</label><select id="lK">${Object.entries(TYPES).filter(([k]) => k !== 'note').map(([k, v]) => `<option value="${k}" ${l.k === k ? 'selected' : ''}>${v.l}</option>`).join('')}</select></div>
+  <div class="fld"><label>Source / channel</label><input id="lB" value="${esc(l.by || '')}" placeholder="e.g. PiXimperfect"></div></div>
+  <div class="row"><div class="fld"><label>Length (optional)</label><input id="lD" value="${esc(l.d || '')}" placeholder="12 min"></div>
+  <div class="fld"><label>Move to topic</label><select id="lM">${DRAFT.topics.map(x => `<option value="${x.id}" ${x.id === tid ? 'selected' : ''}>${esc(x.title)}</option>`).join('')}</select></div></div>
+  <div class="btns"><button class="btn acc" id="lS">Save</button>${i >= 0 ? `<button class="btn gh" id="lUp">↑ Move up</button><button class="btn gh" id="lDn">↓ Down</button><button class="btn red" id="lDel">Delete</button>` : ''}</div>`);
+  $('#lU').addEventListener('change', () => { const u = $('#lU').value; if (ytId(u) && $('#lK').value === 'tool') $('#lK').value = 'video'; if (!$('#lT').value) $('#lT').value = host(u); });
+  $('#lS').onclick = () => {
+    const u = $('#lU').value.trim(); if (!u) return toast('URL is required');
+    const n = { t: $('#lT').value.trim() || host(u), u: safeUrl(u), k: $('#lK').value, by: $('#lB').value.trim(), d: $('#lD').value.trim() };
+    const dest = $('#lM').value;
+    if (i >= 0) t.links.splice(i, 1);
+    const tt = DRAFT.topics.find(x => x.id === dest);
+    if (i >= 0 && dest === tid) tt.links.splice(i, 0, n); else tt.links.push(n);
+    closeModal(); commit(); toast('Saved in draft — tap Publish when ready');
+  };
+  if (i >= 0) {
+    $('#lUp').onclick = () => { if (i > 0) { [t.links[i - 1], t.links[i]] = [t.links[i], t.links[i - 1]]; closeModal(); commit(); } };
+    $('#lDn').onclick = () => { if (i < t.links.length - 1) { [t.links[i + 1], t.links[i]] = [t.links[i], t.links[i + 1]]; closeModal(); commit(); } };
+    $('#lDel').onclick = () => { if (confirm('Delete this link?')) { t.links.splice(i, 1); closeModal(); commit(); } };
+  }
+}
+function topicModal(id, group) {
+  const isNew = !id, t = isNew ? { id: '', group, icon: '📌', color: '#FF5A36', title: '', ta: '', session: '', summary: '', points: [], tip: '', links: [] } : DRAFT.topics.find(x => x.id === id);
+  modal(`<h3>${isNew ? 'New topic' : 'Edit topic'} ${X}</h3><div class="sub">Use **double stars** for bold words in knowledge points.</div>
+  <div class="row"><div class="fld"><label>Title</label><input id="tT" value="${esc(t.title)}"></div>
+  <div class="fld"><label>Tamil line</label><input id="tA" class="ta" value="${esc(t.ta)}"></div></div>
+  <div class="row"><div class="fld"><label>Emoji icon</label><input id="tI" value="${esc(t.icon)}" maxlength="4"></div>
+  <div class="fld"><label>Colour</label><input id="tC" type="color" value="${esc(t.color)}" style="height:42px;padding:4px"></div></div>
+  <div class="row"><div class="fld"><label>Session label</label><input id="tS" value="${esc(t.session)}" placeholder="Session 5"></div>
+  <div class="fld"><label>Section</label><select id="tG">${DRAFT.groups.map(g => `<option value="${g.id}" ${g.id === t.group ? 'selected' : ''}>${esc(g.name)}</option>`).join('')}</select></div></div>
+  <div class="fld"><label>One-line summary</label><input id="tU" value="${esc(t.summary)}"></div>
+  <div class="fld"><label>Quick knowledge — one point per line</label><textarea id="tP" rows="6">${esc((t.points || []).join('\n'))}</textarea></div>
+  <div class="fld"><label>Pro tip</label><input id="tTip" value="${esc(t.tip || '')}"></div>
+  <div class="btns"><button class="btn acc" id="tSave">Save</button>${!isNew ? `<button class="btn gh" id="tUp">↑ Move up</button><button class="btn gh" id="tDn">↓ Down</button><button class="btn red" id="tDel">Delete topic</button>` : ''}</div>`);
+  $('#tSave').onclick = () => {
+    const title = $('#tT').value.trim(); if (!title) return toast('Title is required');
+    Object.assign(t, { title, ta: $('#tA').value.trim(), icon: $('#tI').value.trim() || '📌', color: $('#tC').value, session: $('#tS').value.trim(), group: $('#tG').value, summary: $('#tU').value.trim(), points: $('#tP').value.split('\n').map(s => s.trim()).filter(Boolean), tip: $('#tTip').value.trim() });
+    if (isNew) { let base = title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'topic', s = base, n = 2; while (DRAFT.topics.some(x => x.id === s)) s = base + '-' + n++; t.id = s; DRAFT.topics.push(t); }
+    closeModal(); commit(); if (isNew) location.hash = '#/t/' + t.id;
+  };
+  if (!isNew) {
+    const idx = () => DRAFT.topics.indexOf(t);
+    const swap = d => { const i = idx(), j = i + d; let k = j; while (k >= 0 && k < DRAFT.topics.length && DRAFT.topics[k].group !== t.group) k += d; if (k < 0 || k >= DRAFT.topics.length) return; [DRAFT.topics[i], DRAFT.topics[k]] = [DRAFT.topics[k], DRAFT.topics[i]]; closeModal(); commit(); toast('Order changed'); };
+    $('#tUp').onclick = () => swap(-1); $('#tDn').onclick = () => swap(1);
+    $('#tDel').onclick = () => { if (confirm(`Delete “${t.title}” and its ${t.links.length} links?`)) { DRAFT.topics.splice(idx(), 1); closeModal(); location.hash = '#/'; commit(); } };
+  }
+}
+function groupModal(id) {
+  const g = id ? DRAFT.groups.find(x => x.id === id) : { id: '', name: '', ta: '' };
+  modal(`<h3>${id ? 'Rename section' : 'New section'} ${X}</h3>
+  <div class="fld"><label>Section name</label><input id="sN" value="${esc(g.name)}"></div>
+  <div class="fld"><label>Tamil line</label><input id="sA" value="${esc(g.ta || '')}"></div>
+  <div class="btns"><button class="btn acc" id="sS">Save</button>${id ? '<button class="btn gh" id="sUp">↑ Move up</button><button class="btn red" id="sD">Delete (if empty)</button>' : ''}</div>`);
+  $('#sS').onclick = () => { const n = $('#sN').value.trim(); if (!n) return; g.name = n; g.ta = $('#sA').value.trim(); if (!id) { g.id = 'g' + uid(); DRAFT.groups.push(g); } closeModal(); commit(); };
+  if (id) {
+    $('#sUp').onclick = () => { const i = DRAFT.groups.indexOf(g); if (i > 0) { [DRAFT.groups[i - 1], DRAFT.groups[i]] = [DRAFT.groups[i], DRAFT.groups[i - 1]]; closeModal(); commit(); } };
+    $('#sD').onclick = () => { if (DRAFT.topics.some(t => t.group === id)) return toast('Move or delete its topics first'); DRAFT.groups.splice(DRAFT.groups.indexOf(g), 1); closeModal(); commit(); };
+  }
+}
+function metaModal() {
+  const m = DRAFT.meta;
+  modal(`<h3>Hub info ${X}</h3>
+  <div class="fld"><label>Title</label><input id="mT" value="${esc(m.title)}"></div>
+  <div class="fld"><label>Course / subtitle</label><input id="mS" value="${esc(m.subtitle)}"></div>
+  <div class="fld"><label>Prepared by</label><input id="mI" value="${esc(m.instructor)}"></div>
+  <div class="btns"><button class="btn acc" id="mSave">Save</button><button class="btn gh" id="mImp">⬆ Load a data.json</button></div>`);
+  $('#mSave').onclick = () => { Object.assign(m, { title: $('#mT').value.trim(), subtitle: $('#mS').value.trim(), instructor: $('#mI').value.trim() }); closeModal(); commit(); };
+  $('#mImp').onclick = () => pickFile(j => { if (!j.topics || !j.groups) return toast('This file is not a hub data.json'); DRAFT = j; closeModal(); commit(); toast('Loaded into draft'); });
+}
+
+/* ---------- load live data ---------- */
+async function load() {
+  const cached = LS.get('cache', null);
+  if (cached && (cached.meta?.version || 0) > (LIVE.meta?.version || 0)) { LIVE = cached; if (!EDIT) DATA = LIVE; }
+  route();
+  if (location.protocol.startsWith('http')) {
+    try {
+      const r = await fetch('data.json?t=' + Date.now(), { cache: 'no-store' });
+      if (r.ok) {
+        const j = await r.json();
+        if (j && j.topics && (j.meta?.version || 0) >= (LIVE.meta?.version || 0)) {
+          const changed = JSON.stringify(j) !== JSON.stringify(LIVE);
+          LIVE = j; LS.set('cache', j);
+          if (!EDIT) DATA = LIVE;
+          if (changed && !EDIT) { const y = scrollY; route(); scrollTo(0, y); }
+        }
+      }
+    } catch (e) { /* offline: keep cached */ }
+    if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+  }
+}
+load();
+</script>
+</body>
+</html>
